@@ -39,23 +39,57 @@ img[data-album-image]{-webkit-touch-callout:none;-webkit-user-drag:none;user-sel
  .album-stamp{width:min(19%,4.5rem)}
  .home .portal-photo strong{font-size:clamp(1.17rem,4.7vw,1.58rem)}
 }
+/* Filmowe wejście: ruch tylko wewnątrz kafli; ich cele kliknięcia są nieruchome. */
+.home .portal-photo{--frame-cut:.28s;--frame-shift:18px;--frame-yaw:-13deg;--logo-turn:-16deg}
+.home .portal-point{--frame-cut:.45s;--frame-yaw:10deg}
+.home .portal-center{--frame-cut:.62s;--frame-yaw:13deg}
+.home .portal-photo:is(:hover,:focus-visible){transform:none}
+.home .portal-photo:focus-visible{outline:3px solid #553d73;outline-offset:4px}
+.portal-album::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+ background:linear-gradient(112deg,transparent 37%,#fff5 50%,transparent 62%);opacity:0}
 @media(prefers-reduced-motion:no-preference){
- .home .opening-logo{animation-duration:1.12s}
- .home .intro-banner{animation-duration:1.08s}
- .home .choice-copy{animation-duration:.92s}
- .home .opening-doors .portal-photo{animation:album-cover-in 1.15s var(--delay) cubic-bezier(.16,.76,.26,1) backwards}
- .album-main{animation:album-photo-in 1.33s calc(var(--delay) + .11s) cubic-bezier(.16,.72,.25,1) backwards}
- .album-small,.album-stamp{animation:album-stamp-in 1.12s calc(var(--delay) + .36s) cubic-bezier(.19,.74,.28,1) backwards}
- .home .opening-doors:focus-within .portal-photo,.home .portal-photo:focus-visible,
- .home .opening-doors:focus-within :is(.album-frame,.album-stamp){animation:none}
+ .home .opening-logo{animation:elfiki-title-cue .84s cubic-bezier(.16,.76,.25,1) both}
+ .home .intro-banner{animation:elfiki-copy-cue .73s .11s cubic-bezier(.16,.76,.25,1) both}
+ .home .choice-copy{animation:elfiki-copy-cue .65s .22s cubic-bezier(.16,.76,.25,1) both}
+ .home .opening-doors .portal-photo{animation:none}
+ .portal-album{animation:elfiki-frame-cue .85s var(--frame-cut) cubic-bezier(.16,.72,.24,1) backwards}
+ .album-frame{animation:elfiki-photo-cue 1.08s calc(var(--frame-cut) + .065s) cubic-bezier(.18,.73,.26,1) backwards}
+ .album-small{--turn:11deg;animation-delay:calc(var(--frame-cut) + .2s)}
+ .album-stamp{animation:elfiki-detail-cue .78s calc(var(--frame-cut) + .28s) cubic-bezier(.18,.76,.26,1) backwards}
+ .portal-album::after{animation:elfiki-frame-light .92s calc(var(--frame-cut) + .21s) ease-out both}
+ .home .opening-doors:focus-within :is(.portal-album,.album-frame,.album-stamp),
+ .home .opening-doors:focus-within .portal-album::after{animation:none}
  .enter-card.enter-visible,.enter-media.enter-visible{animation-duration:.94s}
  .enter-text.enter-visible{animation-duration:.78s}
  .reel-ready .film-reel figure{transition-duration:.56s,.8s,.56s}
  .reel-ready .film-reel .reel-active figcaption{animation-duration:.8s}
 }
-@keyframes album-cover-in{from{opacity:.42;transform:perspective(920px) translateY(28px) rotateY(var(--tilt)) rotateX(-11deg) scale(.96)}to{opacity:1;transform:none}}
-@keyframes album-photo-in{from{opacity:.42;transform:translate(-9%,9%) rotate(calc(var(--turn) - 13deg)) scale(.85);clip-path:inset(5% 10% 12% 2% round .5rem)}to{opacity:1;transform:rotate(var(--turn));clip-path:inset(0 round .5rem)}}
-@keyframes album-stamp-in{from{opacity:0;translate:9% -14%;scale:.76}to{opacity:1;translate:0;scale:1}}
+@media(max-width:760px),(pointer:coarse){
+ .home .portal-photo{--frame-shift:8px;--frame-yaw:0deg}
+ .home .opening-logo{--logo-turn:0deg}
+ .home .portal-photo:nth-child(1){--frame-cut:.16s}
+ .home .portal-photo:nth-child(2){--frame-cut:.26s}
+ .home .portal-photo:nth-child(3){--frame-cut:.36s}
+}
+@keyframes elfiki-title-cue{
+ from{opacity:.55;transform:perspective(900px) translateY(-12px) rotateY(var(--logo-turn,-16deg)) scale(.93)}
+ to{opacity:1;transform:none}}
+@keyframes elfiki-copy-cue{
+ from{opacity:.76;transform:translateY(8px)}
+ to{opacity:1;transform:none}}
+@keyframes elfiki-frame-cue{
+ from{opacity:.68;transform:perspective(900px) translateY(calc(var(--frame-shift) * .5)) rotateY(var(--frame-yaw)) scale(.985)}
+ to{opacity:1;transform:none}}
+@keyframes elfiki-photo-cue{
+ from{opacity:.63;transform:translateY(var(--frame-shift)) rotate(var(--turn)) scale(.94);clip-path:inset(5% 2% 12% round .5rem)}
+ to{opacity:1;transform:rotate(var(--turn));clip-path:inset(0 round .5rem)}}
+@keyframes elfiki-detail-cue{
+ from{opacity:.4;translate:5% -7%;scale:.85}
+ to{opacity:1;translate:0;scale:1}}
+@keyframes elfiki-frame-light{
+ 0%{opacity:0;transform:translateX(-70%)}
+ 30%{opacity:.7}
+ 100%{opacity:0;transform:translateX(70%)}}
 @media print{.portal-album,.demo-showcase .gallery{visibility:hidden}}
 .lightbox:has(img[data-album-image])::after{content:"ELFIKI · DEMO";position:absolute;bottom:.9rem;right:.9rem;color:white;background:#2c203bc7;letter-spacing:.1em;font:800 .7rem/1.35 system-ui,sans-serif;border-radius:1rem;padding:.25rem .55rem;pointer-events:none}
 @media print{.lightbox{display:none!important}}
