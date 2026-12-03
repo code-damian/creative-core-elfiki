@@ -1,0 +1,18 @@
+.demo-showcase{max-width:970px;text-align:left;position:relative}
+.demo-showcase p{max-width:60ch}
+.demo-controls{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-block:1.2rem .8rem}
+.demo-controls[hidden],.demo-faq[hidden]{display:none}
+.demo-controls .btn{min-height:44px}
+.gallery.demo-track{display:flex;gap:1rem;overflow:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-color:#8262a5 #f4e3f6;padding:0 0 .65rem}
+.demo-track figure{min-width:0;flex:0 0 100%;scroll-snap-align:start;margin:0;background:#fff9f3;border:1px solid #e8d9ef;border-radius:1.5rem;overflow:hidden}
+.demo-track figure img{display:block;width:100%;height:auto;max-height:350px;object-fit:cover;aspect-ratio:800/520}
+.demo-track figure figcaption{display:grid;gap:.2rem;padding:1rem 1.25rem;color:#3d2c50;min-height:70px}
+.demo-assist{position:fixed;z-index:90;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:flex;align-items:flex-end;flex-direction:column-reverse;gap:.65rem}
+.demo-assist .demo-assist-toggle{background:#402956;color:#fff4fb;border:1px solid #6b4888;box-shadow:0 10px 24px #44285435;min-height:44px}
+.demo-faq{width:min(360px,calc(100vw - 2rem));max-height:65vh;overflow:auto;padding:1rem 1.2rem;background:#fff9f4;color:#392754;border:1px solid #e1cce8;border-radius:1.25rem;box-shadow:0 12px 40px #44285438}
+.demo-faq h2{font-size:clamp(1.2rem,4vw,1.5rem);margin:.3rem 0 .7rem}
+.demo-faq details{border-bottom:1px solid #eee1ef;padding:.55rem 0}
+.demo-faq summary{cursor:pointer;min-height:32px}
+.demo-faq a{color:#593374;text-decoration:underline}
+.demo-faq small{display:block}
+body{padding-bottom:4rem}

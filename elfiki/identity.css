@@ -1,0 +1,106 @@
+/* Shared identity: indigo ink, quince yellow and watermelon pink. */
+:root {
+  --ink:#242147;
+  --paper:#fffbef;
+  --green:#31246f;
+  --lime:#f8d958;
+  --line:#d5c9db;
+  --wash:#f3e8fa;
+  --accent:#56339b;
+  --accent-ink:#48278a;
+  --light:#f8d958;
+  --second:#fa8fae;
+  --hero-ground:#f3e8fa;
+  --card-ground:#fffdf6;
+}
+header{background:var(--paper)}
+.brand{color:var(--green)}
+.brand i{color:var(--accent-ink)}
+.btn:hover{background:var(--accent-ink)}
+.strip,.story{background:var(--green)}
+.planner,.contacts{background:var(--wash);border-color:var(--line)}
+.home .hero{
+  background:radial-gradient(circle at 79% 49%,#f8d958 0 25%,transparent 25.1%),
+    linear-gradient(150deg,#f3e8fa 0 61%,#f7b0bf 61.1%);
+}
+.home .photo{border-radius:49% 49% 44% 15% / 46% 41% 43% 16%;border-color:#fffbef}
+.home .sun{background:#ff7999}
+.home .leaf{background:#b4bdff}
+.home .petal{background:#52349c}
+.home-family{background:#f9e4a6}
+.door[href="/elfiki/przedszkole-i-zlobek/"]{--t:#f8dd73;--f:#633819;border-radius:2rem .55rem 2rem .55rem}
+.door[href="/elfiki/punkt-terapeutyczny/"]{--t:#dfead4;--f:#2a574d;border-radius:4rem 4rem .8rem .8rem}
+.door[href="/elfiki/centrum-elfi/"]{--t:#dedafb;--f:#452d86;border-radius:.6rem 2.4rem .6rem 2.4rem}
+.door .sign.one{border-radius:.23rem;transform:rotate(-15deg)}
+.door .sign.two{border-radius:100% 0 100% 0;transform:rotate(-35deg)}
+.door .sign.three{background:none;border:5px solid var(--f);clip-path:none;border-radius:50%;box-shadow:inset 0 0 0 4px var(--t),inset 0 0 0 7px var(--f)}
+.integracja,.punkt,.centrum{background:var(--paper);color:var(--ink)}
+.integracja{
+  --paper:#fff8df;--ink:#372619;--green:#713d1f;--lime:#f9dc66;--line:#d8b67e;
+  --wash:#f8e6ae;--accent:#a44226;--accent-ink:#80351d;--light:#f7d64d;--second:#f48f73;
+  --hero-ground:#fce58d;--card-ground:#fff2c7;
+}
+.punkt{
+  --paper:#f5f8ee;--ink:#233e34;--green:#264e43;--lime:#dbe9ad;--line:#b6c8b7;
+  --wash:#e1ead9;--accent:#376b5c;--accent-ink:#285747;--light:#d9e7a3;--second:#d7ad95;
+  --hero-ground:#dce7d4;--card-ground:#f8faef;
+}
+.centrum{
+  --paper:#f6f3ff;--ink:#2e254a;--green:#39255f;--lime:#f0d7a8;--line:#cdc0df;
+  --wash:#e9e2f6;--accent:#6a468f;--accent-ink:#543173;--light:#efce9f;--second:#bfa9f3;
+  --hero-ground:#272143;--card-ground:#fcf9ff;
+}
+.subhero{background:var(--hero-ground)}
+.subhero .hero-grid{min-height:clamp(34rem,45vw,49rem)}
+.integracja .subhero{
+  background:repeating-linear-gradient(90deg,transparent 0 43px,#7b4c2020 43px 44px),
+    linear-gradient(160deg,#fff1b2 0 65%,#f6ae8a 65% 100%);
+}
+.integracja .photo{border-radius:1.15rem;inset:10% 12% 9% 9%;border-color:#fff8da;box-shadow:12px 12px 0 #9c422f}
+.integracja .sun{border-radius:12%;background:#f7cd3f}
+.integracja .leaf{border-radius:15%;background:#769cb0;--angle:-11deg}
+.integracja .leaf::after{display:none}
+.integracja .petal{background:#ab4931}
+.integracja .info-card{border:2px solid #a47746;border-radius:.55rem;box-shadow:4px 4px 0 #dfb475;background:var(--card-ground)}
+.integracja .info-card:nth-child(2){background:#f9d1b3}
+.integracja .info-card:nth-child(3){background:#dce9ec}
+.integracja .gallery img{border-radius:.65rem}
+.punkt .subhero{background:radial-gradient(ellipse at 75% 100%,#c2d5b9 0 39%,transparent 39.2%),var(--hero-ground)}
+.punkt .hero-copy{grid-column:2;grid-row:1}
+.punkt .scene{grid-column:1;grid-row:1}
+.punkt .photo{border-radius:50% 50% 3rem 3rem / 45% 45% 3rem 3rem;border-color:#f7faec;box-shadow:0 12px 0 #7da28c,0 30px 42px #233e3429}
+.punkt .sun{background:#e2c29c}
+.punkt .leaf{background:#477a66}
+.punkt .petal{background:#dedfab}
+.punkt .sculpture i{border-radius:38%;background-image:linear-gradient(140deg,#fff8,transparent 65%)}
+.punkt #oferta .feature-grid{display:block;max-width:65rem;margin-inline:auto;border-top:1px solid var(--line)}
+.punkt #oferta .info-card{display:grid;grid-template-columns:1fr 2fr;gap:1rem;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.punkt #oferta .info-card p{margin:0}
+.punkt .gallery img{border-radius:45% 45% 1rem 1rem / 28% 28% 1rem 1rem}
+.centrum .subhero{
+  color:#fff9ed;
+  background:repeating-radial-gradient(circle at 75% 51%,transparent 0 37px,#f5d4ff23 38px 39px),
+    linear-gradient(125deg,#211b3c,#412c5b);
+}
+.centrum .hero-lead{color:#f4d2a4}
+.centrum .subhero .btn:not(.out){background:#f1d2a6;color:#30204c}
+.centrum .photo{border-radius:50%;inset:9% 13%;border:5px solid #efce9f;box-shadow:0 0 0 14px #c7b1fa38,0 0 0 27px #c7b1fa1c}
+.centrum .sun{background:#e9c497}
+.centrum .leaf{background:#a98dd9;border-radius:50%;height:auto;aspect-ratio:1}
+.centrum .leaf::after{display:none}
+.centrum .petal{background:#f1cd9b}
+.centrum .sculpture i{border-radius:50%;background-image:radial-gradient(circle,transparent 35%,#fff5 36% 41%,transparent 42%),linear-gradient(140deg,#fff7,transparent 60%)}
+.centrum .feature-grid{gap:0}
+.centrum .info-card{border:1px solid var(--line);border-radius:0;background:var(--card-ground)}
+.centrum .info-card:nth-child(2){background:#eee5fc}
+.centrum .info-card:nth-child(3){background:#f2e5d7}
+.centrum .gallery img{border-radius:.25rem;border:7px solid #fff}
+@media(max-width:850px){
+  .subhero .hero-grid{min-height:0}
+  .centrum .photo{box-shadow:0 0 0 8px #c7b1fa38,0 0 0 15px #c7b1fa1c}
+}
+@media(max-width:640px){
+  .home .hero{background:linear-gradient(151deg,#f3e8fa 0 64%,#f7b0bf 64.1% 83%,#f8d958 83.1%)}
+  .punkt .hero-copy,.punkt .scene{grid-area:auto}
+  .punkt #oferta .info-card{grid-template-columns:1fr;gap:.45rem}
+}
