@@ -57,7 +57,7 @@ function filterPlaces(type) {
     places.forEach(place => { place.hidden = type !== 'all' && place.dataset.type !== type; });
     const visible = places.filter(place => !place.hidden).length;
     const count = byId('wynik-filtra');
-    if (count) count.textContent = visible === 1 ? '1 lokalizacja' : visible + ' lokalizacje';
+    if (count) count.textContent = visible === 1 ? '1 kontakt do placówki' : visible === 0 ? 'Brak wyników' : visible + ' kontakty do placówek';
 }
 filters.forEach(button => button.addEventListener('click', () => {
     const value = button.dataset.filter ?? '';

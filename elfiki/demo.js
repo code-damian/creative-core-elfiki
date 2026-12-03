@@ -30,6 +30,7 @@ if (track && controls && !track.classList.contains('film-reel')) {
 }
 const hint = document.querySelector('.demo-assist-toggle');
 const panel = document.querySelector('#demo-faq');
+if (hint && panel) {
 function setFAQ(isOpen) {
   hint.setAttribute('aria-expanded', String(isOpen));
   panel.hidden = !isOpen;
@@ -41,3 +42,5 @@ document.addEventListener('keydown', event => {
     hint.focus();
   }
 });
+
+}
