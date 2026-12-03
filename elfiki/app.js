@@ -139,3 +139,36 @@ if (gallery && typeof HTMLDialogElement !== 'undefined') {
         });
     });
 }
+
+// Demo deterrents only; public files still reach the browser. Do not intercept forms,
+// contact links, browser shortcuts, or text outside the public showcase.
+if (document.body.matches('.home,.integracja,.punkt,.centrum')) {
+    const showcase = document.querySelector('main');
+    const protectedMedia = '.portal-album,.demo-showcase img,.lightbox img';
+    document.querySelectorAll('.demo-showcase img,.lightbox img').forEach(image => {
+        image.draggable = false;
+        image.setAttribute('data-album-image', '');
+    });
+    const mediaEvent = event => {
+        if (event.target instanceof Element && event.target.closest(protectedMedia))
+            event.preventDefault();
+    };
+    document.addEventListener('contextmenu', mediaEvent);
+    document.addEventListener('dragstart', mediaEvent);
+    document.addEventListener('copy', event => {
+        const selection = document.getSelection();
+        if (!showcase || event.defaultPrevented || !selection || selection.isCollapsed)
+            return;
+        const exempt = 'input,textarea,select,[contenteditable],a,button,address,.contacts,.places,.contact-office,.family-access';
+        const textNodeInShowcase = node => {
+            const parent = node.nodeType === Node.ELEMENT_NODE ? node : node.parentElement;
+            return parent && showcase.contains(parent) && !parent.closest(exempt);
+        };
+        const range = selection.getRangeAt(0);
+        if (!textNodeInShowcase(range.startContainer) || !textNodeInShowcase(range.endContainer))
+            return;
+        if ([...showcase.querySelectorAll(exempt)].some(el => range.intersectsNode(el)))
+            return;
+        event.preventDefault();
+    });
+}
