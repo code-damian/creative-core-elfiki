@@ -17,7 +17,7 @@ IMAGE_MAX = 2 * 1024 * 1024
 DB = None
 HEADERS = {
     "Cache-Control":"no-store", "X-Content-Type-Options":"nosniff",
-    "Referrer-Policy":"no-referrer", "X-Frame-Options":"DENY",
+    "Referrer-Policy":"same-origin", "X-Frame-Options":"DENY",
     "Content-Security-Policy":"default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
 }
 
