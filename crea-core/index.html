@@ -8,61 +8,67 @@
   <meta name="theme-color" content="#150e16">
   <title>CREA CORE | Strony, sklepy i aplikacje</title>
   <link rel="icon" href="znak.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styl.css?v=miasto-1">
-  <script src="miasto.js" defer></script>
+  <link rel="stylesheet" href="styl.css?v=przejscie-1">
+  <link rel="stylesheet" href="assets/scena/scena.css">
+  <script src="assets/scena/scena.js" defer></script>
 </head>
-<body id="start">
+<body id="start" class="space-page">
+  <div class="space-stage" aria-hidden="true">
+    <img class="space-photo" src="assets/scena/serwerownia.webp" alt="" fetchpriority="high">
+    <div class="space-geometry"><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i></div>
+    <div class="space-core"></div>
+    <div class="space-shade"></div>
+  </div>
   <a class="skip" href="#tresc">Przejdź do treści</a>
   <header class="wrap bar">
     <a class="brand" href="#start"><img src="znak.svg" alt="" width="34" height="34"><b>CREA CORE</b></a>
-    <nav aria-label="Menu główne"><a href="#oferta">Oferta</a><a href="#wspolpraca">Współpraca</a><a href="#kontakt">Kontakt</a></nav>
+    <nav aria-label="Menu główne"><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#kontakt">Kontakt</a></nav>
   </header>
   <main id="tresc">
-    <section class="wrap hero" aria-labelledby="tytul">
+    <section class="wrap hero" data-track="Wejście" aria-labelledby="tytul">
       <div>
-        <p class="label">Niezależne studio cyfrowe</p>
+        <p class="label">CREA CORE · niezależne studio cyfrowe</p>
         <h1 id="tytul">Strony, sklepy<br>i <em>aplikacje.</em></h1>
         <p class="lead">Projektuję i programuję narzędzia dla małych firm. Od pierwszej wizytówki po sklep lub aplikację, która ułatwia codzienną pracę.</p>
-        <a class="button" href="#kontakt">Opowiedz mi o projekcie</a>
+        <a class="button" href="#oferta">Wejdź do środka</a>
+        <p class="space-tip">Przewijaj, by przejść przez serwerownię.</p>
+        <div class="space-controls" hidden><button type="button" data-motion aria-pressed="false">Ogranicz ruch</button><button type="button" data-sound aria-pressed="false">Dźwięk</button></div>
       </div>
-      <figure class="visual portal" aria-hidden="true">
-        <img src="rdzen-miasta.webp" width="1200" height="800" alt="" fetchpriority="high">
-        <span class="core-orbit"></span>
-        <figcaption>CREA CORE · MIASTO CYFROWE</figcaption>
-      </figure>
     </section>
     <section class="wrap section" id="oferta" aria-labelledby="oferta-t">
       <p class="label">Oferta</p>
       <h2 id="oferta-t">Co mogę dla Ciebie zrobić?</h2>
-      <p class="lead">Przewiń, żeby przejechać przez trzy dzielnice, albo wybierz przystanek.</p>
-      <nav class="district-nav" aria-label="Przystanki miasta">
+      <p class="lead">Przejdź do następnej sekcji albo wybierz usługę z listy.</p>
+      <nav class="district-nav" aria-label="Usługi">
         <a href="#pracownia" data-stop="0">Pracownia stron</a>
-        <a href="#handel" data-stop="1">Ulica handlowa</a>
+        <a href="#handel" data-stop="1">Sklepy internetowe</a>
         <a href="#aplikacje" data-stop="2">Centrum aplikacji</a>
       </nav>
       <div class="journey" data-journey>
-        <div class="city-stage" aria-hidden="true">
-          <div class="city-frame"><img src="miasto.svg" width="2400" height="600" alt=""></div>
-          <div class="city-caption"><span>MAPA MIASTA</span><strong data-scene-name>Pracownia stron</strong></div>
-        </div>
         <div class="city-stops">
-          <article id="pracownia" data-scene="Pracownia stron">
+          <article id="pracownia" data-track="Pracownia stron">
             <p class="label">Pracownia stron</p><h3>Strony i blogi</h3>
             <p>Wizytówki, strony ofertowe i blogi. Z czytelnym układem na telefonie i podstawami SEO.</p>
             <a class="button" href="strony-i-blogi/">Zobacz ofertę stron</a>
           </article>
-          <article id="handel" data-scene="Ulica handlowa">
-            <p class="label">Ulica handlowa</p><h3>Sklepy internetowe</h3>
+          <article id="handel" data-track="Sklepy internetowe">
+            <p class="label">Handel online</p><h3>Sklepy internetowe</h3>
             <p>Katalog, koszyk i proces zakupu dopasowane do Twoich produktów i sposobu sprzedaży.</p>
             <a class="button" href="sklepy-internetowe/">Zobacz ofertę sklepów</a>
           </article>
-          <article id="aplikacje" data-scene="Centrum aplikacji">
+          <article id="aplikacje" data-track="Centrum aplikacji">
             <p class="label">Centrum aplikacji</p><h3>Aplikacje i automatyzacje</h3>
             <p>Panele, formularze i programy, które porządkują dane lub zdejmują z głowy powtarzalne zadania.</p>
             <a class="button" href="aplikacje-i-automatyzacje/">Zobacz ofertę aplikacji</a>
           </article>
         </div>
       </div>
+    </section>
+    <section class="wrap section project" id="realizacje" data-track="Realizacje" aria-labelledby="realizacje-t">
+      <p class="label">Wybrana realizacja</p>
+      <h2 id="realizacje-t">Elfiki</h2>
+      <p>Projekt strony dla placówki edukacyjno-terapeutycznej. Trzy przestrzenie, przejrzysta oferta i galeria na wspólnej stronie startowej.</p>
+      <a class="button" href="https://elfiki-demo.onrender.com/elfiki/">Zobacz wersję pokazową</a>
     </section>
     <section class="wrap section process" id="wspolpraca" aria-labelledby="wspolpraca-t">
       <div><p class="label">Współpraca</p><h2 id="wspolpraca-t">Od rozmowy do wdrożenia</h2></div>
@@ -72,13 +78,14 @@
         <li><strong>Uruchamiamy projekt.</strong> Pomagam wdrożyć go na wybranym hostingu i przekazuję pliki.</li>
       </ol>
     </section>
-    <section class="wrap contact" id="kontakt" aria-labelledby="kontakt-t">
+    <section class="wrap contact" id="kontakt" data-track="Kontakt" aria-labelledby="kontakt-t">
       <p class="label">Kontakt</p><h2 id="kontakt-t">Masz pomysł? Pogadajmy.</h2>
       <p>Napisz, komu projekt ma służyć i co ma ułatwiać. Wystarczą dwa zdania.</p>
       <a class="button" href="mailto:info@creacore.pl">Napisz do Damiana</a>
       <p class="address">Damian Kudławiec · info@creacore.pl</p>
     </section>
   </main>
+  <aside class="space-hud" hidden aria-hidden="true"><span data-scene>Wejście</span><span class="space-hud-bar"><i></i></span></aside>
   <footer class="wrap bottom"><span>Damian Kudławiec · wsparcie projektowe: Wiktoria (AI)</span><a href="#start">Wróć na górę</a></footer>
 </body>
 </html>

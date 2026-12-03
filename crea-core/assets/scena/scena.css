@@ -1,0 +1,35 @@
+.space-page{--view-scale:1;--view-brightness:1;--scene-progress:0;position:relative;isolation:isolate}
+.space-stage{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#160e16;pointer-events:none}
+.space-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(var(--view-brightness));transform:scale(var(--view-scale));transform-origin:50% 49%}
+.space-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,9,16,.91),rgba(17,9,16,.7) 39%,rgba(17,9,16,.15) 74%),linear-gradient(0deg,#150e16a8,transparent 23%);z-index:3}
+.space-geometry{position:absolute;inset:0;perspective:650px;perspective-origin:50% 49%;transform-style:preserve-3d}
+.space-gate{position:absolute;inset:8% 11%;border:1px solid #ff9a655e;border-bottom-color:#ff5f5e62;box-shadow:inset 0 0 18px #ff5a4f26,0 0 20px #ff5a4f1b;border-radius:4px;transform:translateZ(-1500px);opacity:0}
+.space-gate::before,.space-gate::after{content:"";position:absolute;top:8%;bottom:8%;width:2px;background:linear-gradient(transparent,#ff955e99,transparent)}
+.space-gate::before{left:0}.space-gate::after{right:0}
+.space-core{position:absolute;left:50%;top:49%;width:5vmin;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffe1a4,#f8703e 25%,#bd26353d 55%,transparent 73%);transform:translate(-50%,-50%);opacity:.58;animation:core-pulse 4.5s ease-in-out infinite}
+@keyframes core-pulse{50%{opacity:.88;transform:translate(-50%,-50%) scale(1.3)}}
+.space-page .bar{position:relative;background:#160e16e8;padding-inline:clamp(.65rem,2vw,1.3rem);border-radius:0 0 1rem 1rem}
+.space-page .hero{min-height:calc(100svh - 5rem);display:flex;align-items:center;padding-block:3rem}
+.space-page .hero>div{max-width:45rem}
+.space-page .hero h1{max-width:9ch}
+.space-page .lead,.space-tip{color:#f3dfe4}
+.space-tip{margin:1rem 0 .45rem}
+.space-controls{display:flex;flex-wrap:wrap;gap:.55rem}
+.space-controls[hidden],.space-hud[hidden]{display:none}
+.space-controls button{display:inline-flex;align-items:center;padding:.3rem .85rem;min-height:2.75rem;background:#231520e8;color:var(--ink);border:1px solid #ba665d;border-radius:100px;font:inherit;cursor:pointer}
+.space-controls button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.space-controls button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.space-page .section,.space-page .contact{padding-inline:clamp(1rem,4vw,3rem);background:#1b111bd9;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:clamp(1rem,5vw,4rem)}
+.space-page .journey{display:block}
+.space-page .city-stops article{min-height:max(17rem,45vh);max-width:48rem}
+.space-page .section .city-stops article:last-child{border-bottom:0}
+.space-page .project p:not(.label){max-width:52ch;color:var(--muted)}
+.space-page .bottom{background:#160e16e8;padding-inline:1rem;border-radius:1rem 1rem 0 0}
+.space-hud{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:flex;align-items:center;gap:.7rem;z-index:4;padding:.45rem .7rem;border:1px solid #934c4f;border-radius:.65rem;background:#1a101aed;font-size:.875rem;pointer-events:none}
+.space-hud-bar{width:3.5rem;height:.22rem;border-radius:100px;background:#574054;overflow:hidden}
+.space-hud-bar i{display:block;height:100%;background:#ffa271;transform:scaleX(var(--scene-progress));transform-origin:left}
+.space-page[data-still="true"] .space-photo{transform:none}
+.space-page[data-still="true"] .space-geometry{visibility:hidden}
+.space-page[data-still="true"] .space-core{animation:none}
+@media(max-width:48rem){.space-shade{background:linear-gradient(90deg,#150e16df,#150e1660),linear-gradient(0deg,#150e16c9,transparent 38%)}.space-hud{display:none}.space-gate{inset:12% 6%}.space-page .city-stops article{scroll-margin-top:1rem}}
+@media(prefers-reduced-motion:reduce){.space-page:not([data-still="false"]) .space-photo{transform:none}.space-page:not([data-still="false"]) .space-core{animation:none}.space-page:not([data-still="false"]) .space-geometry{visibility:hidden}}
