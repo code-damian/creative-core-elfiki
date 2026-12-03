@@ -1,6 +1,6 @@
 const track = document.querySelector('.demo-track');
 const controls = document.querySelector('.demo-controls');
-if (track && controls) {
+if (track && controls && !track.classList.contains('film-reel')) {
   const slides = Array.from(track.querySelectorAll('figure'));
   const position = controls.querySelector('.demo-position');
   let current = 0;
