@@ -45,3 +45,10 @@ h3{font-size:clamp(1.35rem,2.3vw,1.9rem)}
 @media(max-width:48rem){.hero,.process{grid-template-columns:1fr}.visual{max-width:34rem}.services{grid-template-columns:1fr}.hero{padding-block:3rem}.bar{flex-wrap:wrap}.bar nav a{min-height:2.75rem;display:inline-flex;align-items:center}}
 @media(max-width:26rem){.wrap{width:calc(100% - 2rem)}.bar{gap:.15rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.services h3 a{text-decoration-color:var(--accent);text-decoration-thickness:.07em;text-underline-offset:.2em}
+.services h3 a:hover,.category-links a:hover{color:var(--accent)}
+.category-intro{padding-block:clamp(3rem,9vw,7.5rem)}
+.category-intro h1{max-width:16ch;font-size:clamp(2.6rem,6.8vw,6.1rem);overflow-wrap:anywhere}
+.category-intro .lead{max-width:49ch}
+.category-links{display:flex;flex-wrap:wrap;gap:1rem 2rem;color:var(--muted)}
