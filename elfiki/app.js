@@ -116,7 +116,7 @@ const gallery = document.querySelector('.gallery');
 if (gallery && typeof HTMLDialogElement !== 'undefined') {
     const dialog = document.createElement('dialog');
     dialog.className = 'lightbox';
-    dialog.setAttribute('aria-label', 'Powiększona ilustracja');
+    dialog.setAttribute('aria-label', 'Powiększone zdjęcie');
     dialog.innerHTML = '<button type="button" class="btn" autofocus>Zamknij</button><img alt="">';
     const enlarged = dialog.querySelector('img');
     const close = dialog.querySelector('button');
@@ -129,7 +129,7 @@ if (gallery && typeof HTMLDialogElement !== 'undefined') {
         const trigger = document.createElement('button');
         trigger.type = 'button';
         trigger.className = 'photo-trigger';
-        trigger.setAttribute('aria-label', 'Powiększ ilustrację: ' + photo.alt);
+        trigger.setAttribute('aria-label', 'Powiększ zdjęcie: ' + photo.alt);
         photo.replaceWith(trigger);
         trigger.append(photo);
         trigger.addEventListener('click', () => {
