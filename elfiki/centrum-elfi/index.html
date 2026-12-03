@@ -1,67 +1,252 @@
 <!doctype html>
 <html lang="pl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Centrum Elfi przy ul. Białołęckiej 233 wspiera dzieci, młodzież i ich rodziny. Zespół pomaga dobrać formę konsultacji, diagnozy lub terapii.">
-<meta name="theme-color" content="#fff6ee">
-<title>Centrum Terapii i Diagnozy Elfi | Elfiki Warszawa</title>
-<link rel="icon" href="/elfiki/assets/logo.webp" type="image/webp">
-<link rel="stylesheet" href="/elfiki/fonts.css">
-<link rel="stylesheet" href="/elfiki/style.css">
-<link rel="stylesheet" href="/elfiki/identity.css">
-<link rel="stylesheet" href="/elfiki/opening.css">
-<link rel="stylesheet" href="/elfiki/pastel.css">
-<script type="module" src="/elfiki/app.js"></script>
-<link rel="stylesheet" href="/elfiki/demo.css">
-<script type="module" src="/elfiki/demo.js"></script>
-<link rel="stylesheet" href="/elfiki/film.css">
-<script type="module" src="/elfiki/film.js"></script>
-<link rel="stylesheet" href="/elfiki/experience.css">
-<script type="module" src="/elfiki/experience.js"></script>
-<link rel="stylesheet" href="/elfiki/identity-update.css">
-<script type="module" src="/elfiki/identity-update.js"></script>
-</head>
-<body class="centrum">
-<a class="skip" href="#tresc">Przejdź do treści</a>
-<header><div class="wrap bar">
-<a class="brand" href="/elfiki/" aria-label="Elfiki — strona główna"><i aria-hidden="true">✦</i>elfiki.</a>
-<button class="menu btn out" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
-<nav id="nav" class="nav" aria-label="Menu główne"><a href="/elfiki/#przestrzenie">Nasze przestrzenie</a><a href="/elfiki/#o-nas">O nas</a><a href="/elfiki/dla-rodzicow/">Dla rodziców</a><a href="/elfiki/kontakt/" data-contact="all">Kontakt</a><a class="btn" href="/elfiki/konto/">Konto</a></nav>
-</div></header>
-<main id="tresc">
-<section class="hero subhero"><div class="wrap hero-grid">
-<div class="hero-copy"><a class="back-link" href="/elfiki/#przestrzenie">Wszystkie przestrzenie Elfików</a>
-<h1>Centrum Terapii i Diagnozy Elfi</h1><p class="hero-lead">Zacznij od rozmowy. Znajdź wsparcie.</p><p>Centrum Elfi przy ul. Białołęckiej 233 wspiera dzieci, młodzież i ich rodziny. Zespół pomaga dobrać formę konsultacji, diagnozy lub terapii.</p>
-<div class="actions"><a class="btn" href="#kontakt">Umów konsultację</a><a class="btn out" href="#oferta">Poznaj ofertę</a></div></div>
-<div class="scene scene-centrum">
-      <div class="paper sun" aria-hidden="true"></div>
-      <div class="photo category-illustration category-centrum" aria-hidden="true"><i></i><i></i><i></i><span>✦</span></div>
-      <div class="paper leaf" aria-hidden="true"></div><div class="paper petal" aria-hidden="true"></div>
-      <div class="sculpture" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <canvas class="garden" aria-hidden="true"></canvas>
-    </div>
-</div></section>
-<nav class="section-nav" aria-label="Na tej stronie"><div class="wrap"><a href="#oferta">Oferta</a><a href="#pierwsza-wizyta">Pierwsze kroki</a><a href="#pytania">Pytania rodziców</a><a href="#kontakt">Kontakt</a></div></nav>
-<section id="oferta" class="section wrap"><h2>Konsultacja, diagnoza i terapia</h2><div class="feature-grid"><article class="info-card"><h3>Konsultacja</h3><p>Możesz zacząć od rozmowy o tym, co obserwujesz w domu, w szkole lub w przedszkolu. Specjalista pomoże ustalić, jaki rodzaj wsparcia warto rozważyć.</p></article><article class="info-card"><h3>Diagnoza</h3><p>Zakres spotkań zależy od zgłaszanych potrzeb. Zapytaj zespół o przebieg diagnozy i sposób omówienia jej wyników.</p></article><article class="info-card"><h3>Terapia</h3><p>Zespół dobiera formę wsparcia do potrzeb dziecka oraz możliwości rodziny. Podczas rozmowy możesz zapytać o cele zajęć i sposób omawiania postępów.</p></article></div></section>
-<section id="pierwsza-wizyta" class="section next-steps"><div class="wrap"><h2>Od czego zacząć?</h2><div class="feature-grid"><article class="info-card"><h3>Opisz, z czym przychodzisz</h3><p>Powiedz, czego dotyczy sprawa i w jakich sytuacjach najczęściej potrzebne jest wsparcie.</p></article><article class="info-card"><h3>Zapytaj o przygotowanie</h3><p>Przy umawianiu terminu zapytaj, czy warto przynieść wcześniejsze opinie albo własne notatki z obserwacji.</p></article><article class="info-card"><h3>Umów pierwszy termin</h3><p>Potwierdź miejsce spotkania, czas trwania oraz aktualny koszt konsultacji.</p></article></div><a class="btn out" href="https://centrumdiagnozy.netlify.app/">Pełna oferta Elfi</a></div></section>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="Centrum Elfi przy ul. Białołęckiej 233 wspiera dzieci, młodzież i ich rodziny. Zespół pomaga dobrać formę konsultacji, diagnozy lub terapii."
+    />
+    <meta name="theme-color" content="#fff6ee" />
+    <title>Centrum Terapii i Diagnozy Elfi | Elfiki Warszawa</title>
+    <link rel="icon" href="/elfiki/assets/logo.webp" type="image/webp" />
+    <link rel="stylesheet" href="/elfiki/fonts.css" />
+    <link rel="stylesheet" href="/elfiki/style.css" />
+    <link rel="stylesheet" href="/elfiki/identity.css" />
+    <link rel="stylesheet" href="/elfiki/opening.css" />
+    <link rel="stylesheet" href="/elfiki/pastel.css" />
+    <script type="module" src="/elfiki/app.js"></script>
+    <link rel="stylesheet" href="/elfiki/demo.css" />
+    <script type="module" src="/elfiki/demo.js"></script>
+    <link rel="stylesheet" href="/elfiki/film.css" />
+    <script type="module" src="/elfiki/film.js"></script>
+    <link rel="stylesheet" href="/elfiki/experience.css" />
+    <script type="module" src="/elfiki/experience.js"></script>
+    <link rel="stylesheet" href="/elfiki/identity-update.css" />
+    <script type="module" src="/elfiki/identity-update.js"></script>
+  </head>
+  <body class="centrum">
+    <a class="skip" href="#tresc">Przejdź do treści</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/elfiki/" aria-label="Elfiki — strona główna">
+          <i aria-hidden="true">✦</i>
+          elfiki.
+        </a>
+        <button class="menu btn out" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+        <nav id="nav" class="nav" aria-label="Menu główne">
+          <a href="/elfiki/#przestrzenie">Nasze przestrzenie</a>
+          <a href="/elfiki/#o-nas">O nas</a>
+          <a href="/elfiki/dla-rodzicow/">Dla rodziców</a>
+          <a href="/elfiki/kontakt/" data-contact="all">Kontakt</a>
+          <a class="btn" href="/elfiki/konto/">Konto</a>
+        </nav>
+      </div>
+    </header>
+    <main id="tresc">
+      <section class="hero subhero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <a class="back-link" href="/elfiki/#przestrzenie">Wszystkie przestrzenie Elfików</a>
+            <h1>Centrum Terapii i Diagnozy Elfi</h1>
+            <p class="hero-lead">Zacznij od rozmowy. Znajdź wsparcie.</p>
+            <p>
+              Centrum Elfi przy ul. Białołęckiej 233 wspiera dzieci, młodzież i ich rodziny. Zespół pomaga
+              dobrać formę konsultacji, diagnozy lub terapii.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#kontakt">Umów konsultację</a>
+              <a class="btn out" href="#oferta">Poznaj ofertę</a>
+            </div>
+          </div>
+          <div class="scene scene-centrum">
+            <div class="paper sun" aria-hidden="true"></div>
+            <div class="photo category-illustration category-centrum" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+              <span>✦</span>
+            </div>
+            <div class="paper leaf" aria-hidden="true"></div>
+            <div class="paper petal" aria-hidden="true"></div>
+            <div class="sculpture" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <canvas class="garden" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </section>
+      <nav class="section-nav" aria-label="Na tej stronie">
+        <div class="wrap">
+          <a href="#oferta">Oferta</a>
+          <a href="#pierwsza-wizyta">Pierwsze kroki</a>
+          <a href="#pytania">Pytania rodziców</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </nav>
+      <section id="oferta" class="section wrap">
+        <h2>Konsultacja, diagnoza i terapia</h2>
+        <div class="feature-grid">
+          <article class="info-card">
+            <h3>Konsultacja</h3>
+            <p>
+              Możesz zacząć od rozmowy o tym, co obserwujesz w domu, w szkole lub w przedszkolu. Specjalista
+              pomoże ustalić, jaki rodzaj wsparcia warto rozważyć.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Diagnoza</h3>
+            <p>
+              Zakres spotkań zależy od zgłaszanych potrzeb. Zapytaj zespół o przebieg diagnozy i sposób
+              omówienia jej wyników.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Terapia</h3>
+            <p>
+              Zespół dobiera formę wsparcia do potrzeb dziecka oraz możliwości rodziny. Podczas rozmowy możesz
+              zapytać o cele zajęć i sposób omawiania postępów.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="pierwsza-wizyta" class="section next-steps">
+        <div class="wrap">
+          <h2>Od czego zacząć?</h2>
+          <div class="feature-grid">
+            <article class="info-card">
+              <h3>Opisz, z czym przychodzisz</h3>
+              <p>Powiedz, czego dotyczy sprawa i w jakich sytuacjach najczęściej potrzebne jest wsparcie.</p>
+            </article>
+            <article class="info-card">
+              <h3>Zapytaj o przygotowanie</h3>
+              <p>
+                Przy umawianiu terminu zapytaj, czy warto przynieść wcześniejsze opinie albo własne notatki z
+                obserwacji.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Umów pierwszy termin</h3>
+              <p>Potwierdź miejsce spotkania, czas trwania oraz aktualny koszt konsultacji.</p>
+            </article>
+          </div>
+          <a class="btn out" href="https://centrumdiagnozy.netlify.app/">Pełna oferta Elfi</a>
+        </div>
+      </section>
 
-<section id="pytania" class="faq section"><div class="wrap parents"><h2>Pytania rodziców</h2><div><details><summary>Czy mogę zapytać o konsultację dla nastolatka?</summary><p>Tak. Centrum wspiera dzieci, młodzież i ich rodziny.</p></details><details><summary>Czy muszę wiedzieć, którego specjalisty potrzebuję?</summary><p>Przy pierwszym kontakcie wystarczy opisać potrzeby. Zespół pomoże wybrać odpowiednią formę rozmowy.</p></details><details><summary>Gdzie potwierdzę terminy i ceny?</summary><p>Zajrzyj do pełnej oferty Elfi lub skontaktuj się bezpośrednio z centrum.</p></details></div></div></section>
-<section id="kontakt" class="section wrap"><h2>Kontakt i dojazd</h2><p>Telefon, e-mail i wskazówki dojazdu znajdziesz na stronie kontaktowej.</p><a class="btn out" href="/elfiki/kontakt/?placowka=centrum#kontakt">Pokaż kontakt do tej przestrzeni</a></section>
-</main>
-<footer class="foot project-footer"><div class="wrap project-footer-inner">
-<p class="footer-label">Elfiki <span>·</span> Opieka, edukacja i terapia</p>
-<a class="footer-source" href="https://www.elfiki.info/">Oficjalna strona placówki</a>
-<a class="footer-source footer-admin" href="/elfiki/panel-admina/">Podgląd Admina</a>
-<div class="footer-icons" aria-label="Profile społecznościowe i autor projektu">
-<span class="footer-icon placeholder-icon" role="img" aria-label="Facebook, link nieaktywny" title="Facebook · link jeszcze nieaktywny"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.2 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.2V10H8v3h2.8v8z"/></svg></span>
-<span class="footer-icon placeholder-icon" role="img" aria-label="YouTube, link nieaktywny" title="YouTube · link jeszcze nieaktywny"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M21 7.2c-.2-1.1-.9-1.8-2-2-1.5-.3-4.2-.3-7-.3s-5.5 0-7 .3c-1.1.2-1.8.9-2 2-.3 1.4-.3 3.2-.3 4.8s0 3.4.3 4.8c.2 1.1.9 1.8 2 2 1.5.3 4.2.3 7 .3s5.5 0 7-.3c1.1-.2 1.8-.9 2-2 .3-1.4.3-3.2.3-4.8s0-3.4-.3-4.8Zm-11.2.9v7.8l6.3-3.9-6.3-3.9Z"/></svg></span>
-<button class="footer-icon author-open" type="button" aria-label="O twórcy strony i platformie Creative Core" aria-haspopup="dialog" aria-controls="autor-strony" title="O twórcy strony"><img src="/elfiki/assets/znak-tworcy.svg" width="31" height="31" alt=""></button>
-</div></div></footer>
-<dialog class="author-dialog" id="autor-strony" aria-labelledby="autor-title"><div class="author-inner"><form method="dialog" class="author-close"><button type="submit" class="btn out" autofocus aria-label="Zamknij okno o twórcy">Zamknij</button></form>
-<img class="author-mark" src="/elfiki/assets/znak-tworcy.svg" width="52" height="52" alt="" aria-hidden="true"><p class="film-kicker">Projekt i programowanie</p><h2 id="autor-title">Damian Kudławiec</h2><p>Niezależny twórca strony. Odpowiada za projekt i zaprogramowanie serwisu.</p>
-<address><a href="tel:+48697944846">697 944 846</a><a href="mailto:damian.kudlawiec@gmail.com">damian.kudlawiec@gmail.com</a></address>
-<p class="author-signature">Platforma <strong>Creative Core</strong></p></div></dialog>
-</body>
+      <section id="pytania" class="faq section">
+        <div class="wrap parents">
+          <h2>Pytania rodziców</h2>
+          <div>
+            <details>
+              <summary>Czy mogę zapytać o konsultację dla nastolatka?</summary>
+              <p>Tak. Centrum wspiera dzieci, młodzież i ich rodziny.</p>
+            </details>
+            <details>
+              <summary>Czy muszę wiedzieć, którego specjalisty potrzebuję?</summary>
+              <p>
+                Przy pierwszym kontakcie wystarczy opisać potrzeby. Zespół pomoże wybrać odpowiednią formę
+                rozmowy.
+              </p>
+            </details>
+            <details>
+              <summary>Gdzie potwierdzę terminy i ceny?</summary>
+              <p>Zajrzyj do pełnej oferty Elfi lub skontaktuj się bezpośrednio z centrum.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="kontakt" class="section wrap">
+        <h2>Kontakt i dojazd</h2>
+        <p>Telefon, e-mail i wskazówki dojazdu znajdziesz na stronie kontaktowej.</p>
+        <a class="btn out" href="/elfiki/kontakt/?placowka=centrum#kontakt">
+          Pokaż kontakt do tej przestrzeni
+        </a>
+      </section>
+    </main>
+    <footer class="foot project-footer">
+      <div class="wrap project-footer-inner">
+        <p class="footer-label">
+          Elfiki
+          <span>·</span>
+          Opieka, edukacja i terapia
+        </p>
+        <a class="footer-source" href="https://www.elfiki.info/">Oficjalna strona placówki</a>
+        <a class="footer-source footer-admin" href="/elfiki/panel-admina/">Podgląd panelu administratora</a>
+        <div class="footer-icons" aria-label="Profile społecznościowe i informacje o projekcie">
+          <span
+            class="footer-icon placeholder-icon"
+            role="img"
+            aria-label="Facebook, link nieaktywny"
+            title="Facebook · link jeszcze nieaktywny"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M14.2 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.2V10H8v3h2.8v8z"
+              />
+            </svg>
+          </span>
+          <span
+            class="footer-icon placeholder-icon"
+            role="img"
+            aria-label="YouTube, link nieaktywny"
+            title="YouTube · link jeszcze nieaktywny"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M21 7.2c-.2-1.1-.9-1.8-2-2-1.5-.3-4.2-.3-7-.3s-5.5 0-7 .3c-1.1.2-1.8.9-2 2-.3 1.4-.3 3.2-.3 4.8s0 3.4.3 4.8c.2 1.1.9 1.8 2 2 1.5.3 4.2.3 7 .3s5.5 0 7-.3c1.1-.2 1.8-.9 2-2 .3-1.4.3-3.2.3-4.8s0-3.4-.3-4.8Zm-11.2.9v7.8l6.3-3.9-6.3-3.9Z"
+              />
+            </svg>
+          </span>
+          <button
+            class="footer-icon author-open"
+            type="button"
+            aria-label="O projekcie i Creative Core"
+            aria-haspopup="dialog"
+            aria-controls="autor-strony"
+            title="O projekcie"
+          >
+            <img src="/elfiki/assets/znak-tworcy.svg" width="31" height="31" alt="" />
+          </button>
+        </div>
+      </div>
+    </footer>
+    <dialog class="author-dialog" id="autor-strony" aria-labelledby="autor-title">
+      <div class="author-inner">
+        <form method="dialog" class="author-close">
+          <button type="submit" class="btn out" autofocus aria-label="Zamknij informacje o projekcie">
+            Zamknij
+          </button>
+        </form>
+        <img
+          class="author-mark"
+          src="/elfiki/assets/znak-tworcy.svg"
+          width="52"
+          height="52"
+          alt=""
+          aria-hidden="true"
+        />
+        <p class="film-kicker">Realizacja projektu</p>
+        <h2 id="autor-title">Damian Kudławiec</h2>
+        <p>Niezależny twórca stron. Prowadzi projekt i odpowiada za jego rozwój.</p>
+        <address>
+          <a href="tel:+48697944846">697 944 846</a>
+          <a href="mailto:damian.kudlawiec@gmail.com">damian.kudlawiec@gmail.com</a>
+        </address>
+        <p class="author-signature">
+          Platforma
+          <strong>Creative Core</strong>
+        </p>
+      </div>
+    </dialog>
+  </body>
 </html>

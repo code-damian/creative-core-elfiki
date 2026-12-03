@@ -295,7 +295,7 @@ def main():
         print("Nowe hasło "+DEMO_ADMIN+": "+pw,flush=True)
         return
     server=ThreadingHTTPServer(("0.0.0.0" if HOSTED else "127.0.0.1",args.port),Handler)
-    print("Elfiki staging: "+ORIGIN if HOSTED else f"Elfiki offline: http://127.0.0.1:{server.server_port}/",flush=True)
+    print("Elfiki · tryb testowy online: "+ORIGIN if HOSTED else f"Elfiki · tryb lokalny: http://127.0.0.1:{server.server_port}/",flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close()

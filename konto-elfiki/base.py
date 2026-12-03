@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Elfiki: prototyp offline, biblioteka standardowa Pythona."""
+"""Elfiki: wersja lokalna oparta na bibliotece standardowej Pythona."""
 import argparse, base64, hashlib, hmac, html, io, json, os, re, secrets, sqlite3, time
 from datetime import date
 from email import policy
@@ -91,7 +91,7 @@ def new_fields(value):
             raise Rejected(400,"Schemat: Etykieta | text/textarea/date/select | tak/nie | opcje wyboru.")
         options=[x.strip() for x in parts[3].split(";") if x.strip()] if len(parts)==4 else []
         if (parts[1]=="select" and (len(options)<2 or len(options)>12 or any(len(x)>90 for x in options) or len(set(options))!=len(options))) or (parts[1]!="select" and options):
-            raise Rejected(400,"Pole select musi mieć 2–12 różnych opcji oddzielonych średnikami.")
+            raise Rejected(400,"Lista wyboru musi mieć od 2 do 12 różnych opcji oddzielonych średnikami.")
         if parts[0].casefold() in {x["label"].casefold() for x in rows}:raise Rejected(400,"Etykiety pól nie mogą się powtarzać.")
         rows.append({"label":parts[0],"type":parts[1],"required":parts[2]=="tak","options":options})
     if not 1<=len(rows)<=15:raise Rejected(400,"Formularz musi mieć od 1 do 15 pól.")

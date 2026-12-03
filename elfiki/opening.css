@@ -57,7 +57,7 @@ body{background:var(--paper)}
 @keyframes land-logo{from{opacity:0;transform:translate3d(0,-14vh,-440px) rotateX(-45deg) scale(.66)}to{opacity:1;transform:none}}
 @keyframes land-copy{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes land-portal{from{opacity:0;transform:translate3d(var(--from-x),11vh,-480px) rotateY(var(--from-angle)) rotateX(25deg) scale(.72)}to{opacity:1;transform:none}}
-/* Each space carries the materials of its entrance into the rest of the site. */
+/* Każda podstrona zachowuje kolory swojej przestrzeni. */
 .integracja{--paper:#fbf0e2;--ink:#392a26;--green:#653b31;--wash:#f3dccb;--line:#cba998;--accent:#985039;--accent-ink:#774332;--light:#e9a47e;--second:#bbaed0;--card-ground:#f9e3d3}
 .integracja .subhero{background:repeating-linear-gradient(90deg,transparent 0 47px,#965d4020 47px 48px),linear-gradient(155deg,#f8e4d6 0 65%,#dfb0a1 65%)}
 .integracja .photo{border-color:#f8e6d9;box-shadow:12px 12px 0 #a85e49}

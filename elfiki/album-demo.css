@@ -1,4 +1,4 @@
-/* Three album covers: archival photos, paper frames and original vector stamps. */
+/* Trzy okładki z archiwalnymi zdjęciami w papierowych ramkach. */
 .home .opening-doors{gap:clamp(.85rem,2.1vw,1.55rem);text-align:left}
 .home .portal-photo{--cover:#ffebdb;--cover2:#fbc5ce;--stamp:#8c3d58;--frame:#fff8ee;--rim:#c98699;--turn:-7deg;--delay:.25s;--tilt:-12deg;
  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto;align-content:stretch;justify-items:start;
@@ -39,7 +39,7 @@ img[data-album-image]{-webkit-touch-callout:none;-webkit-user-drag:none;user-sel
  .album-stamp{width:min(19%,4.5rem)}
  .home .portal-photo strong{font-size:clamp(1.17rem,4.7vw,1.58rem)}
 }
-/* Filmowe wejście: ruch tylko wewnątrz kafli; ich cele kliknięcia są nieruchome. */
+/* Filmowe wejście animuje wnętrze kafli, nie przesuwając samych odnośników. */
 .home .portal-photo{--frame-cut:.28s;--frame-shift:18px;--frame-yaw:-13deg;--logo-turn:-16deg}
 .home .portal-point{--frame-cut:.45s;--frame-yaw:10deg}
 .home .portal-center{--frame-cut:.62s;--frame-yaw:13deg}
