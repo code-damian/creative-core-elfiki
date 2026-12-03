@@ -38,3 +38,9 @@
 @keyframes mark-jump{0%{opacity:0;transform:perspective(620px) translateY(-16px) rotateY(-21deg) scale(.91)}70%{opacity:1;transform:translateY(2px)}100%{opacity:1;transform:none}}
 @keyframes menu-jump{from{opacity:0;transform:translateY(-13px) scale(.94)}to{opacity:1;transform:none}}
 @keyframes author-open{from{opacity:0;transform:perspective(700px) translateY(11px) rotateX(-9deg) scale(.97)}to{opacity:1;transform:none}}
+.home .about-mission{margin:0}.about-mission :is(h1,#o-nas-title){font-size:clamp(2rem,6.6vw,5.25rem);line-height:1.04;letter-spacing:-.05em;max-width:13ch;overflow-wrap:anywhere;margin:0 0 .85rem}
+.family-access{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;margin-block:clamp(1.5rem,5vw,4rem);padding:clamp(1.2rem,4vw,2.4rem);color:#403054;background:linear-gradient(130deg,#f8e9ff,#e6f4e8 63%,#fff0ce);border:1px solid #d5c1e4;border-radius:1.65rem;box-shadow:0 18px 30px #4e346316}
+.family-access>div{max-width:50ch}.family-access h2{margin:.25rem 0}.family-access p:last-child{margin-bottom:0}
+.project-footer .project-footer-inner{grid-template-columns:1fr auto auto auto}.footer-admin{white-space:nowrap}
+@media(min-width:981px) and (max-width:1090px){.bar .nav{gap:.65rem}.bar .nav a{font-size:.92rem}}
+@media(max-width:780px){.project-footer .project-footer-inner{grid-template-columns:1fr}.family-access .btn{width:100%;justify-content:center}.about-mission #o-nas-title{font-size:clamp(2rem,8vw,3.55rem)}}

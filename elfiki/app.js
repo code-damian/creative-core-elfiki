@@ -31,7 +31,7 @@ function updateRoute() {
         return;
     }
     if (location.pathname === '/elfiki/' && ['rodzice', 'historia', 'kontakt'].includes(section)) {
-        location.replace({ rodzice: '/elfiki/dla-rodzicow/', historia: '/elfiki/o-nas/', kontakt: '/elfiki/kontakt/' }[section]);
+        location.replace({ rodzice: '/elfiki/dla-rodzicow/', historia: '/elfiki/#o-nas', kontakt: '/elfiki/kontakt/' }[section]);
         return;
     }
     const target = document.getElementById(section);

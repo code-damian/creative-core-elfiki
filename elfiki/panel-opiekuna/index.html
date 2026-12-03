@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>Panel Opiekuna · Elfiki</title>
+<link rel="stylesheet" href="./caregiver.css">
+<script type="module" src="./caregiver.js"></script>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header><div class="wrap bar"><a class="brand" href="/elfiki/"><span aria-hidden="true">✦</span>elfiki.</a><nav aria-label="Nawigacja"><a href="/elfiki/">Strona Elfików</a><a href="/elfiki/panel-admina/">Podgląd Admina</a></nav></div></header>
+<main id="tresc" class="wrap">
+<section class="hero" aria-labelledby="page-title"><div><p class="eyebrow"><span aria-hidden="true"></span> Ścieżka opiekuna</p><h1 id="page-title">Panel Opiekuna</h1><p>Sprawdź, jak wygląda zakładanie konta, logowanie i pierwszy dzień w portalu Elfików.</p></div><div class="orbit" aria-hidden="true"><i></i><i></i><i></i><strong>✦</strong></div></section>
+<aside class="notice"><strong>To demonstracja, nie prawdziwa rekrutacja.</strong> Wybieraj wyłącznie fikcyjne dane i wymyśl nowe hasło tylko do testu. Dane próbne zostają w tej przeglądarce; nic nie jest wysyłane do Elfików.</aside>
+<noscript><p class="notice">Interaktywny pokaz wymaga JavaScriptu.</p></noscript>
+<section id="auth" hidden aria-label="Wejście do panelu" class="auth">
+<div class="chooser"><button id="choose-register" class="btn" aria-pressed="true" type="button">Załóż konto próbne</button><button id="choose-login" class="btn subtle" aria-pressed="false" type="button">Zaloguj się</button><button id="try-demo" class="btn subtle" type="button">Wejdź bez rejestracji</button></div>
+<p id="status" role="status" hidden></p>
+<div id="sign-up" class="surface">
+<ol class="steps" aria-label="Kroki rejestracji"><li aria-current="step">01 <span>Profil</span></li><li>02 <span>Placówka</span></li><li>03 <span>Dostęp</span></li><li>04 <span>Podsumowanie</span></li></ol>
+<form id="register" autocomplete="off" novalidate>
+<section data-step="0"><h2 tabindex="-1">Twój profil próbny</h2><p>Wybierz gotowy pseudonim oraz przykładową rolę.</p>
+<div class="fields">
+<label>Fikcyjny pseudonim <select name="alias" required aria-describedby="reg-alias-error"><option value="">Wybierz pseudonim</option><option value="opiekun-sowa">Opiekun Sowa</option><option value="opiekun-lis">Opiekun Lis</option><option value="opiekun-jez">Opiekun Jeż</option><option value="opiekun-wydra">Opiekun Wydra</option></select><small class="error" id="reg-alias-error"></small></label>
+<label>Rola w demonstracji <select name="relation" required aria-describedby="reg-relation-error"><option value="">Wybierz rolę</option><option value="rodzic">Rodzic</option><option value="opiekun">Opiekun prawny</option><option value="upowazniony">Opiekun upoważniony</option></select><small class="error" id="reg-relation-error"></small></label>
+</div><p id="derived-email" class="fine" aria-live="polite">Adres do logowania zostanie wybrany na podstawie pseudonimu.</p></section>
+<section data-step="1" hidden><h2 tabindex="-1">Wybierz placówkę i grupę</h2><p>Poniższe grupy są przykładowe i nie informują o wolnych miejscach.</p><div class="fields">
+<label>Placówka <select name="site" required aria-describedby="reg-site-error"><option value="">Wybierz placówkę</option><option value="integracja">Przedszkole i żłobek integracyjny</option><option value="punkt">Punkt terapeutyczny</option><option value="centrum">Centrum Elfi</option></select><small class="error" id="reg-site-error"></small></label>
+<label>Przykładowa grupa <select name="group" required aria-describedby="reg-group-error" disabled><option value="">Najpierw wybierz placówkę</option></select><small class="error" id="reg-group-error"></small></label>
+<label>Preferowany format komunikatów <select name="view"><option value="standard">Standardowy</option><option value="kontrast">Podwyższony kontrast</option></select></label>
+</div></section>
+<section data-step="2" hidden><h2 tabindex="-1">Ustaw dostęp do demo</h2><p>Użyj nowego hasła. Nie wpisuj hasła używanego w innych serwisach.</p><div class="fields">
+<label>Hasło próbne <input name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="rules reg-password-error"><small id="rules">Minimum 8 znaków: wielka litera, mała litera, cyfra i znak specjalny.</small><small class="error" id="reg-password-error"></small></label>
+<label>Powtórz hasło <input name="confirm" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="reg-confirm-error"><small class="error" id="reg-confirm-error"></small></label>
+</div></section>
+<section data-step="3" hidden><h2 tabindex="-1">Sprawdź dane próbne</h2><dl class="review" id="review"></dl><div class="validation"><p><strong>Symulacja weryfikacji adresu</strong></p><p>Żadna wiadomość nie zostanie wysłana. Przepisz kod próbny widoczny tutaj.</p><div class="fields"><p>Kod próbny: <strong id="verify-code"></strong></p><label>Wpisz kod próbny <input name="verify" type="text" inputmode="numeric" maxlength="6" autocomplete="off" required aria-describedby="reg-verify-error"><small class="error" id="reg-verify-error"></small></label></div></div><label class="check"><input name="confirmLocal" type="checkbox" required aria-describedby="reg-confirmLocal-error"><span>Rozumiem, że tworzę tylko lokalne konto próbne. Nie jest to wniosek do placówki.</span></label><small class="error" id="reg-confirmLocal-error"></small></section>
+<div class="actions"><button id="previous" class="btn subtle" type="button" hidden>Wstecz</button><button id="next" class="btn" type="submit">Dalej</button></div>
+</form>
+</div>
+<div id="sign-in" class="surface" hidden><h2 tabindex="-1">Zaloguj się do demo</h2><p>Użyj fikcyjnego adresu nadanego przy rejestracji w tej przeglądarce.</p>
+<form id="login" autocomplete="off" novalidate>
+<div class="fields"><label>Adres próbny <input name="email" type="email" maxlength="48" autocomplete="off" placeholder="opiekun-sowa@example.test" required aria-describedby="login-email-error"><small id="login-email-error" class="error"></small></label><label>Hasło próbne <input name="password" type="password" autocomplete="off" maxlength="128" required aria-describedby="login-password-error"><small id="login-password-error" class="error"></small></label></div>
+<p id="login-error" class="error" role="alert"></p>
+<div class="actions"><button class="btn" type="submit">Wejdź do panelu</button></div></form>
+<details id="forgot"><summary>Nie pamiętam hasła</summary><p>Demo nie wysyła wiadomości i nie ma odzyskiwania hasła. Możesz wejść bez rejestracji albo usunąć próbne konta na tym urządzeniu i zacząć od nowa.</p></details></div>
+</section>
+<section id="dashboard" hidden aria-labelledby="dashboard-title">
+<div class="surface dash-head"><div><p class="eyebrow"><span aria-hidden="true"></span> Konto próbne</p><h2 id="dashboard-title" tabindex="-1">Pulpit opiekuna</h2><p id="dashboard-profile"></p></div><button id="logout" type="button" class="btn subtle">Wyloguj się</button></div>
+<div class="dashboard-grid"><article class="surface update"><p class="eyebrow">01 · Aktualności</p><h3 id="news-title"></h3><p id="news-content"></p><span class="pill">Przykładowy komunikat</span></article><article class="surface request"><p class="eyebrow">02 · Zgłoszenie</p><h3 id="request-title"></h3><p id="request-content"></p><span class="pill" id="request-status"></span></article><article class="surface next"><p class="eyebrow">03 · Następny krok</p><h3>Zapoznaj się z rekrutacją</h3><p>Przejdź do informacji na stronie demonstracyjnej. Ten panel niczego nie wysyła do placówki.</p><a class="btn subtle" href="/elfiki/dla-rodzicow/#rekrutacja">Informacje dla rodziców</a></article></div>
+</section>
+<div class="clean"><button id="reset-local" type="button" class="flat" hidden>Usuń dane demo z tej przeglądarki</button><p id="startup-error" class="error" hidden></p></div>
+</main>
+<footer><div class="wrap">Elfiki <span aria-hidden="true">✦</span> Podgląd demonstracyjny</div></footer>
+</body></html>
