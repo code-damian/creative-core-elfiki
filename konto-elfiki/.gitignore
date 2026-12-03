@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dane/
+*.db
+*.db-shm
+*.db-wal
+.env
