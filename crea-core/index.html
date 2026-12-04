@@ -5,24 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="CREA CORE, niezależne studio Damiana Kudławca. Projektowanie i tworzenie stron internetowych, blogów, sklepów, aplikacji i automatyzacji.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#150e16">
+  <meta name="theme-color" content="#f5f2fb">
   <title>CREA CORE | Strony, sklepy i aplikacje</title>
   <link rel="icon" href="znak.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styl.css?v=przejscie-1">
+  <link rel="stylesheet" href="styl.css?v=galeria-1">
   <link rel="stylesheet" href="assets/scena/scena.css">
+  <link rel="stylesheet" href="assets/galeria/galeria.css">
   <script src="assets/scena/scena.js" defer></script>
+  <script src="assets/galeria/galeria.js" defer></script>
 </head>
-<body id="start" class="space-page">
+<body id="start" class="space-page light-studio">
   <div class="space-stage" aria-hidden="true">
-    <img class="space-photo" src="assets/scena/serwerownia.webp" alt="" fetchpriority="high">
+    <img class="space-photo" src="assets/galeria/studio.webp" alt="" fetchpriority="high">
     <div class="space-geometry"><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i><i class="space-gate"></i></div>
     <div class="space-core"></div>
     <div class="space-shade"></div>
   </div>
   <a class="skip" href="#tresc">Przejdź do treści</a>
   <header class="wrap bar">
-    <a class="brand" href="#start"><img src="znak.svg" alt="" width="34" height="34"><b>CREA CORE</b></a>
-    <nav aria-label="Menu główne"><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="brand" href="#start"><img src="assets/galeria/logotyp.svg" alt="CREA CORE" width="158" height="24"></a>
+    <nav aria-label="Menu główne"><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#do-pobrania">Do pobrania</a><a href="#kontakt">Kontakt</a></nav>
   </header>
   <main id="tresc">
     <section class="wrap hero" data-track="Wejście" aria-labelledby="tytul">
@@ -31,18 +33,18 @@
         <h1 id="tytul">Strony, sklepy<br>i <em>aplikacje.</em></h1>
         <p class="lead">Projektuję i programuję narzędzia dla małych firm. Od pierwszej wizytówki po sklep lub aplikację, która ułatwia codzienną pracę.</p>
         <a class="button" href="#oferta">Wejdź do środka</a>
-        <p class="space-tip">Przewijaj, by przejść przez serwerownię.</p>
+        <p class="space-tip">Przewijaj, by przejść od pomysłu do gotowego projektu.</p>
         <div class="space-controls" hidden><button type="button" data-motion aria-pressed="false">Ogranicz ruch</button><button type="button" data-sound aria-pressed="false">Dźwięk</button></div>
       </div>
     </section>
     <section class="wrap section" id="oferta" aria-labelledby="oferta-t">
       <p class="label">Oferta</p>
       <h2 id="oferta-t">Co mogę dla Ciebie zrobić?</h2>
-      <p class="lead">Przejdź do następnej sekcji albo wybierz usługę z listy.</p>
+      <p class="lead">Wybierz usługę albo przewijaj dalej. Światło i perspektywa zmienią się wraz z rozdziałem.</p>
       <nav class="district-nav" aria-label="Usługi">
         <a href="#pracownia" data-stop="0">Pracownia stron</a>
         <a href="#handel" data-stop="1">Sklepy internetowe</a>
-        <a href="#aplikacje" data-stop="2">Centrum aplikacji</a>
+        <a href="#aplikacje" data-stop="2">Aplikacje i gry</a>
       </nav>
       <div class="journey" data-journey>
         <div class="city-stops">
@@ -57,8 +59,8 @@
             <a class="button" href="sklepy-internetowe/">Zobacz ofertę sklepów</a>
           </article>
           <article id="aplikacje" data-track="Centrum aplikacji">
-            <p class="label">Centrum aplikacji</p><h3>Aplikacje i automatyzacje</h3>
-            <p>Panele, formularze i programy, które porządkują dane lub zdejmują z głowy powtarzalne zadania.</p>
+            <p class="label">Interaktywne narzędzia</p><h3>Aplikacje, programy i gry</h3>
+            <p>Panele, programy użytkowe, automatyzacje i gry przeglądarkowe. Na dole możesz wypróbować i pobrać pierwsze gotowe pozycje.</p>
             <a class="button" href="aplikacje-i-automatyzacje/">Zobacz ofertę aplikacji</a>
           </article>
         </div>
@@ -77,6 +79,42 @@
         <li><strong>Pokazuję pierwszą wersję.</strong> Sprawdzasz układ i działanie. Dopiero wtedy dopracowujemy szczegóły.</li>
         <li><strong>Uruchamiamy projekt.</strong> Pomagam wdrożyć go na wybranym hostingu i przekazuję pliki.</li>
       </ol>
+    </section>
+    <section class="wrap section lab" id="konfigurator" data-track="Konfigurator" aria-labelledby="konfigurator-t">
+      <p class="label">Interaktywne studio</p>
+      <h2 id="konfigurator-t">Ustaw swój kierunek</h2>
+      <p>Wybierz rodzaj projektu i akcent kolorystyczny. Zobacz, jak zmienia się napis w przestrzeni, a gotowy brief otwórz w poczcie.</p>
+      <div class="lab-grid">
+        <div class="type-specimen" aria-hidden="true"><div class="type-credit">PRÓBKA TYPOGRAFICZNA</div><div class="type-relief" data-relief>CREA<br>CORE</div></div>
+        <form class="brief" data-brief>
+          <label for="rodzaj">Rodzaj projektu</label>
+          <select id="rodzaj" name="rodzaj"><option>Strona lub blog</option><option>Sklep internetowy</option><option>Aplikacja lub program</option><option>Gra przeglądarkowa</option></select>
+          <label for="akcent">Akcent wizualny</label>
+          <select id="akcent" name="akcent"><option value="lawenda">Lawenda</option><option value="mieta">Mięta</option><option value="koral">Koral</option></select>
+          <label for="potrzeby">Co projekt ma umożliwiać?</label>
+          <textarea id="potrzeby" name="potrzeby" maxlength="700" rows="3" placeholder="Np. zapisy na zajęcia i kontakt z klientem"></textarea>
+          <p>Przycisk otwiera szkic wiadomości. Nic nie wysyła automatycznie.</p>
+          <a class="button" data-brief-mail href="mailto:info@creacore.pl?subject=Zapytanie%20projektowe">Otwórz zapytanie w poczcie</a>
+        </form>
+      </div>
+    </section>
+    <section class="wrap section downloads" id="do-pobrania" data-track="Do pobrania" aria-labelledby="pliki-t">
+      <p class="label">Bezpłatne narzędzia CREA CORE</p>
+      <h2 id="pliki-t">Gotowe do pobrania</h2>
+      <p>Małe, działające pozycje. Otwórz w przeglądarce albo zapisz plik i uruchom go offline. Bez instalatora i bez konta.</p>
+      <div class="orbit" data-orbit>
+        <div class="orbit-stage" aria-label="Obrotowy katalog" tabindex="0">
+          <div class="orbit-card" data-card><span>GRA</span><b>◇ ◯</b><strong>Łowcy par</strong></div>
+          <div class="orbit-card" data-card><span>PROGRAM</span><b>Aa</b><strong>Porządek w tekście</strong></div>
+          <div class="orbit-card" data-card><span>APLIKACJA</span><b>✓</b><strong>Tablica zadań</strong></div>
+        </div>
+        <div class="orbit-controls" hidden><button type="button" data-prev>Poprzednia</button><span data-index aria-live="polite"></span><button type="button" data-next>Następna</button></div>
+      </div>
+      <ul class="download-list">
+        <li><div><strong>Łowcy par</strong><small>Gra pamięciowa · HTML</small></div><div><a href="do-pobrania/lowcy-par.html">Zagraj</a><a href="do-pobrania/lowcy-par.html" download>Pobierz grę</a></div></li>
+        <li><div><strong>Porządek w tekście</strong><small>Program do czyszczenia tekstu · HTML</small></div><div><a href="do-pobrania/tekst.html">Uruchom</a><a href="do-pobrania/tekst.html" download>Pobierz program</a></div></li>
+        <li><div><strong>Tablica zadań</strong><small>Lista z eksportem · HTML</small></div><div><a href="do-pobrania/tablica.html">Otwórz</a><a href="do-pobrania/tablica.html" download>Pobierz aplikację</a></div></li>
+      </ul>
     </section>
     <section class="wrap contact" id="kontakt" data-track="Kontakt" aria-labelledby="kontakt-t">
       <p class="label">Kontakt</p><h2 id="kontakt-t">Masz pomysł? Pogadajmy.</h2>
