@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+portal.sqlite3*
+skrzynka-testowa.txt
+klucz-testowy

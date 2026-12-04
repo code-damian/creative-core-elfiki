@@ -3,126 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CREA CORE, niezależne studio Damiana Kudławca. Projektowanie i tworzenie stron internetowych, blogów, sklepów, aplikacji i automatyzacji.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f5f2fb">
-  <title>CREA CORE | Strony, sklepy i aplikacje</title>
+  <meta name="description" content="CREA CORE: strony, sklepy, aplikacje, gry i dedykowane systemy. Katalog narzędzi oraz blog o automatyzacji i technologiach.">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>CREA CORE | Studio produktów cyfrowych</title>
   <link rel="icon" href="znak.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styl.css?v=galeria-1">
-  <link rel="stylesheet" href="assets/scena/scena.css">
-  <link rel="stylesheet" href="assets/galeria/galeria.css?v=stabilne">
-  <script src="assets/scena/scena.js" defer></script>
-  <script src="assets/galeria/galeria.js?v=stabilne" defer></script>
+  <link rel="stylesheet" href="assets/studio/studio.css?v=1">
+  <script src="assets/studio/studio.js?v=1" defer></script>
 </head>
-<body id="start" class="space-page light-studio">
-  <div class="space-stage" aria-hidden="true">
-    <img class="space-photo" src="assets/galeria/studio.webp" alt="" fetchpriority="high">
-    <div class="space-core"></div>
-    <div class="space-shade"></div>
-  </div>
+<body id="start">
   <a class="skip" href="#tresc">Przejdź do treści</a>
-  <header class="wrap bar">
-    <a class="brand" href="#start"><img src="assets/galeria/logotyp.svg" alt="CREA CORE" width="158" height="24"></a>
-    <nav aria-label="Menu główne"><a href="#oferta">Oferta</a><a href="#realizacje">Realizacje</a><a href="#do-pobrania">Do pobrania</a><a href="#kontakt">Kontakt</a></nav>
+  <header class="mast wrap">
+    <a class="wordmark" href="#start"><img src="assets/galeria/logotyp.svg" alt="CREA CORE" width="157" height="24"></a>
+    <p>Niezależne studio produktów cyfrowych</p>
+    <nav aria-label="Szybkie odnośniki">
+      <a href="katalog/">Katalog</a><a href="konto/">Konto</a>
+      <button class="menu-button" type="button" aria-controls="menu" aria-haspopup="dialog" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+    </nav>
+    <noscript><nav aria-label="Menu"><a href="#oferta">Oferta</a><a href="blog/">Blog</a><a href="#kontakt">Kontakt</a></nav></noscript>
   </header>
-  <main id="tresc">
-    <section class="wrap hero light-hero" data-track="Wejście" aria-labelledby="tytul">
-      <div class="entry-copy">
-        <p class="label">CREA CORE · niezależne studio cyfrowe</p>
-        <h1 id="tytul">Strony, sklepy<br>i <em>aplikacje.</em></h1>
-        <p class="lead">Projektuję i programuję narzędzia dla małych firm. Od pierwszej wizytówki po sklep lub aplikację, która ułatwia codzienną pracę.</p>
-        <a class="button" href="#oferta">Wejdź do środka</a>
-        <p class="space-tip">Przewiń w dół, żeby zobaczyć ofertę, realizacje i narzędzia.</p>
-        <div class="space-controls" hidden><button type="button" data-motion aria-pressed="false">Ogranicz ruch</button><button type="button" data-sound aria-pressed="false">Dźwięk</button></div>
+  <dialog id="menu" class="mega" aria-labelledby="menu-t">
+    <div class="wrap mega-inner">
+      <div class="mega-top"><h2 id="menu-t">Gdzie chcesz zajrzeć?</h2><button class="menu-button" type="button" data-close-menu autofocus>Zamknij <span aria-hidden="true">×</span></button></div>
+      <div class="mega-grid">
+        <nav class="mega-offer" aria-label="Usługi"><span>Projektujemy i budujemy</span>
+          <a href="#strony">Strony i sklepy</a><a href="#aplikacje">Aplikacje i gry</a><a href="#automatyzacje">Automatyzacje i skrypty</a><a href="#systemy">Systemy i integracje</a><a href="#analiza">Inżynieria wsteczna</a>
+        </nav>
+        <nav aria-label="CREA CORE"><span>Odkrywaj</span>
+          <a href="katalog/">Katalog produktów</a><a href="blog/">Blog technologiczny</a><a href="#realizacje">Realizacje</a><a href="konto/">Konto i zgłoszenia</a><a href="#kontakt">Kontakt</a>
+        </nav>
       </div>
+    </div>
+  </dialog>
+  <main id="tresc">
+    <section class="hero" aria-labelledby="hero-t">
+      <img class="hero-photo" src="assets/studio/pracownia.webp" width="1620" height="1080" alt="" fetchpriority="high">
+      <div class="hero-content wrap">
+        <p class="eyebrow"><span></span> PROJEKTOWANIE · KOD · WDROŻENIE</p>
+        <h1 id="hero-t">Kod, który robi<br><em>konkretną robotę.</em></h1>
+        <p>Strony, sklepy, aplikacje i systemy na zamówienie. Dla firm, które chcą działać sprawniej, i dla osób, które mają własny pomysł.</p>
+        <div class="actions"><a class="button" href="#oferta">Zobacz, co robimy</a><a class="button ghost" href="katalog/">Otwórz katalog</a></div>
+      </div>
+      <div class="hero-note">CREA CORE / PRACOWNIA CYFROWA</div>
+    </section>
+    <section class="wrap leadin" aria-label="Dla kogo">
+      <a class="audience firm" href="#systemy"><span>01 / DLA FIRM</span><strong>Uprość procesy, nie pracę ludzi.</strong><p>Systemy, automatyzacja i integracje, które oszczędzają czas zespołu.</p></a>
+      <a class="audience solo" href="#kontakt"><span>02 / INDYWIDUALNIE</span><strong>Masz pomysł? Nadajmy mu formę.</strong><p>Od małej strony i skryptu po grę albo narzędzie do własnego projektu.</p></a>
     </section>
     <section class="wrap section" id="oferta" aria-labelledby="oferta-t">
-      <p class="label">Oferta</p>
-      <h2 id="oferta-t">Co mogę dla Ciebie zrobić?</h2>
-      <p class="lead">Wybierz usługę albo przewijaj dalej. Światło i perspektywa zmienią się wraz z rozdziałem.</p>
-      <nav class="district-nav" aria-label="Usługi">
-        <a href="#pracownia" data-stop="0">Pracownia stron</a>
-        <a href="#handel" data-stop="1">Sklepy internetowe</a>
-        <a href="#aplikacje" data-stop="2">Aplikacje i gry</a>
-      </nav>
-      <div class="journey" data-journey>
-        <div class="city-stops">
-          <article id="pracownia" data-track="Pracownia stron">
-            <p class="label">Pracownia stron</p><h3>Strony i blogi</h3>
-            <p>Wizytówki, strony ofertowe i blogi. Z czytelnym układem na telefonie i podstawami SEO.</p>
-            <a class="button" href="strony-i-blogi/">Zobacz ofertę stron</a>
-          </article>
-          <article id="handel" data-track="Sklepy internetowe">
-            <p class="label">Handel online</p><h3>Sklepy internetowe</h3>
-            <p>Katalog, koszyk i proces zakupu dopasowane do Twoich produktów i sposobu sprzedaży.</p>
-            <a class="button" href="sklepy-internetowe/">Zobacz ofertę sklepów</a>
-          </article>
-          <article id="aplikacje" data-track="Centrum aplikacji">
-            <p class="label">Interaktywne narzędzia</p><h3>Aplikacje, programy i gry</h3>
-            <p>Panele, programy użytkowe, automatyzacje i gry przeglądarkowe. Na dole możesz wypróbować i pobrać pierwsze gotowe pozycje.</p>
-            <a class="button" href="aplikacje-i-automatyzacje/">Zobacz ofertę aplikacji</a>
-          </article>
-        </div>
+      <div class="section-head"><p class="eyebrow"><span></span> OFERTA</p><h2 id="oferta-t">Inny pomysł.<br>Inne rozwiązanie.</h2><p>Dobieramy technologię do zadania. Nie wciskamy każdemu tego samego szablonu.</p></div>
+      <div class="services">
+        <article class="card websites" id="strony" data-reveal><span>01 / WWW</span><h3>Strony i sklepy</h3><p>Wizytówki, blogi, strony ofertowe oraz sprzedaż online. Wygodna obsługa i dobry widok na telefonie.</p><div class="actions"><a href="strony-i-blogi/">Strony i blogi</a><a href="sklepy-internetowe/">Sklepy</a></div></article>
+        <article class="card apps" id="aplikacje" data-reveal><span>02 / PRODUKT</span><h3>Aplikacje, programy i gry</h3><p>Narzędzia dla użytkowników i zespołów, panele, interaktywne prezentacje, quizy i gry przeglądarkowe.</p><a href="aplikacje-i-automatyzacje/">Zobacz możliwości</a></article>
+        <article class="card automation" id="automatyzacje" data-reveal><span>03 / PROCES</span><h3>Automatyzacja i skrypty</h3><p>Raporty, porządkowanie danych, powiadomienia i zadania, które dziś ktoś wykonuje ręcznie.</p><a href="#konfigurator">Opisz proces do uproszczenia</a></article>
+        <article class="card systems" id="systemy" data-reveal><span>04 / ZAPLECZE</span><h3>Systemy prywatne i firmowe</h3><p>Portale, pulpity, obieg zgłoszeń i integracje. Dostęp według ról, historia zmian i jasne zasady utrzymania.</p><a href="#kontakt">Porozmawiajmy o systemie</a></article>
+        <article class="card reverse" id="analiza" data-reveal><span>05 / ANALIZA</span><h3>Inżynieria wsteczna</h3><p>Dokumentowanie istniejących rozwiązań, analiza formatów i odzyskiwanie kompatybilności w projektach, do których masz uprawnienia.</p><a href="#kontakt">Przedstaw swoje narzędzie</a></article>
       </div>
     </section>
-    <section class="wrap section project" id="realizacje" data-track="Realizacje" aria-labelledby="realizacje-t">
-      <p class="label">Wybrana realizacja</p>
-      <h2 id="realizacje-t">Elfiki</h2>
-      <p>Projekt strony dla placówki edukacyjno-terapeutycznej. Trzy przestrzenie, przejrzysta oferta i galeria na wspólnej stronie startowej.</p>
-      <a class="button" href="https://elfiki-demo.onrender.com/elfiki/">Zobacz wersję pokazową</a>
+    <section class="wrap feature" id="realizacje" aria-labelledby="real-t" data-reveal>
+      <div><p class="eyebrow"><span></span> WYBRANA REALIZACJA</p><h2 id="real-t">Elfiki</h2><p>Trzy przestrzenie edukacji i terapii, wspólne wejście, galeria i czytelna nawigacja dla rodziców.</p><a class="button" href="https://elfiki-demo.onrender.com/elfiki/">Zobacz projekt</a></div>
+      <div class="feature-art" aria-hidden="true"><div class="mini-window"><span>ELFIKI</span><div><i></i><i></i><i></i></div></div></div>
     </section>
-    <section class="wrap section process" id="wspolpraca" aria-labelledby="wspolpraca-t">
-      <div><p class="label">Współpraca</p><h2 id="wspolpraca-t">Od rozmowy do wdrożenia</h2></div>
-      <ol>
-        <li><strong>Ustalamy cel.</strong> Mówisz, czego potrzebujesz. Ustalamy zakres i wycenę, zanim zacznę.</li>
-        <li><strong>Pokazuję pierwszą wersję.</strong> Sprawdzasz układ i działanie. Dopiero wtedy dopracowujemy szczegóły.</li>
-        <li><strong>Uruchamiamy projekt.</strong> Pomagam wdrożyć go na wybranym hostingu i przekazuję pliki.</li>
-      </ol>
+    <section class="wrap section explore" id="do-pobrania" aria-labelledby="odkrywaj-t">
+      <p class="eyebrow"><span></span> OD STUDIA DLA CIEBIE</p><h2 id="odkrywaj-t">Sprawdź w działaniu.</h2>
+      <div class="explore-grid"><article class="card catalog-card" data-reveal><h3>Katalog</h3><p>Gry, programy, aplikacje i szablony. Otwórz lub pobierz dostępne materiały. Zakupy pojawią się później.</p><a class="button" href="katalog/">Przejdź do katalogu</a></article>
+      <article class="card blog-card" data-reveal><h3>Blog</h3><p>Automatyzacja, technologie, gry i decyzje, które warto podjąć przed pierwszą linijką kodu.</p><a class="button" href="blog/">Czytaj blog</a></article></div>
     </section>
-    <section class="wrap section lab" id="konfigurator" data-track="Konfigurator" aria-labelledby="konfigurator-t">
-      <p class="label">Interaktywne studio</p>
-      <h2 id="konfigurator-t">Ustaw swój kierunek</h2>
-      <p>Wybierz rodzaj projektu i akcent kolorystyczny. Zobacz, jak zmienia się napis w przestrzeni, a gotowy brief otwórz w poczcie.</p>
-      <div class="lab-grid">
-        <div class="type-specimen" aria-hidden="true"><div class="type-credit">PRÓBKA TYPOGRAFICZNA</div><div class="type-relief" data-relief>CREA<br>CORE</div></div>
-        <form class="brief" data-brief>
-          <label for="rodzaj">Rodzaj projektu</label>
-          <select id="rodzaj" name="rodzaj"><option>Strona lub blog</option><option>Sklep internetowy</option><option>Aplikacja lub program</option><option>Gra przeglądarkowa</option></select>
-          <label for="akcent">Akcent wizualny</label>
-          <select id="akcent" name="akcent"><option value="lawenda">Lawenda</option><option value="mieta">Mięta</option><option value="koral">Koral</option></select>
-          <label for="potrzeby">Co projekt ma umożliwiać?</label>
-          <textarea id="potrzeby" name="potrzeby" maxlength="700" rows="3" placeholder="Np. zapisy na zajęcia i kontakt z klientem"></textarea>
-          <p>Przycisk otwiera szkic wiadomości. Nic nie wysyła automatycznie.</p>
-          <a class="button" data-brief-mail href="mailto:info@creacore.pl?subject=Zapytanie%20projektowe">Otwórz zapytanie w poczcie</a>
-        </form>
-      </div>
+    <section class="wrap section" id="wspolpraca" aria-labelledby="wspolpraca-t">
+      <p class="eyebrow"><span></span> WSPÓŁPRACA</p><h2 id="wspolpraca-t">Od rozmowy do wdrożenia.</h2>
+      <figure class="process-photo" data-reveal><img src="assets/galeria/studio.webp" width="1480" height="987" loading="lazy" decoding="async" alt=""><figcaption>Projekt, prototyp i iteracja.</figcaption></figure>
+      <ol class="steps"><li><strong>Ustalamy cel</strong><p>Najpierw problem i zakres, potem technologia i koszt.</p></li><li><strong>Pokazujemy pierwszą wersję</strong><p>Sprawdzasz działanie przed dalszą rozbudową.</p></li><li><strong>Przekazujemy projekt</strong><p>Wdrożenie, pliki i zasady późniejszej obsługi.</p></li></ol>
     </section>
-    <section class="wrap section downloads" id="do-pobrania" data-track="Do pobrania" aria-labelledby="pliki-t">
-      <p class="label">Bezpłatne narzędzia CREA CORE</p>
-      <h2 id="pliki-t">Gotowe do pobrania</h2>
-      <p>Małe, działające pozycje. Otwórz w przeglądarce albo zapisz plik i uruchom go offline. Bez instalatora i bez konta.</p>
-      <div class="orbit" data-orbit>
-        <div class="orbit-stage" aria-label="Obrotowy katalog" tabindex="0">
-          <div class="orbit-card" data-card><span>GRA</span><b>◇ ◯</b><strong>Łowcy par</strong></div>
-          <div class="orbit-card" data-card><span>PROGRAM</span><b>Aa</b><strong>Porządek w tekście</strong></div>
-          <div class="orbit-card" data-card><span>APLIKACJA</span><b>✓</b><strong>Tablica zadań</strong></div>
-        </div>
-        <div class="orbit-controls" hidden><button type="button" data-prev>Poprzednia</button><span data-index aria-live="polite"></span><button type="button" data-next>Następna</button></div>
-      </div>
-      <ul class="download-list">
-        <li><div><strong>Łowcy par</strong><small>Gra pamięciowa · HTML</small></div><div><a href="do-pobrania/lowcy-par.html">Zagraj</a><a href="do-pobrania/lowcy-par.html" download>Pobierz grę</a></div></li>
-        <li><div><strong>Porządek w tekście</strong><small>Program do czyszczenia tekstu · HTML</small></div><div><a href="do-pobrania/tekst.html">Uruchom</a><a href="do-pobrania/tekst.html" download>Pobierz program</a></div></li>
-        <li><div><strong>Tablica zadań</strong><small>Lista z eksportem · HTML</small></div><div><a href="do-pobrania/tablica.html">Otwórz</a><a href="do-pobrania/tablica.html" download>Pobierz aplikację</a></div></li>
-      </ul>
+    <section class="wrap section brief-section" id="konfigurator" aria-labelledby="brief-t" data-reveal>
+      <div><p class="eyebrow"><span></span> KONFIGURATOR</p><h2 id="brief-t">Zacznij od krótkiego briefu.</h2><p>Wybierz rodzaj projektu i napisz, co ma się po nim zmienić. Gotowe zapytanie otworzysz w swojej poczcie i samodzielnie wyślesz.</p></div>
+      <form class="brief" data-brief><label for="rodzaj">Rodzaj projektu</label><select name="rodzaj" id="rodzaj"><option>Strona lub sklep</option><option>Aplikacja lub gra</option><option>Automatyzacja lub skrypt</option><option>System lub integracja</option><option>Analiza istniejącego rozwiązania</option></select><label for="potrzeby">Opisz cel</label><textarea name="potrzeby" id="potrzeby" rows="3" maxlength="700" placeholder="Co ma być łatwiejsze po wdrożeniu?"></textarea><a class="button" data-mail href="mailto:info@creacore.pl?subject=Zapytanie%20projektowe">Otwórz zapytanie w poczcie</a></form>
     </section>
-    <section class="wrap contact" id="kontakt" data-track="Kontakt" aria-labelledby="kontakt-t">
-      <p class="label">Kontakt</p><h2 id="kontakt-t">Masz pomysł? Pogadajmy.</h2>
-      <p>Napisz, komu projekt ma służyć i co ma ułatwiać. Wystarczą dwa zdania.</p>
-      <a class="button" href="mailto:info@creacore.pl">Napisz do Damiana</a>
-      <p class="address">Damian Kudławiec · info@creacore.pl</p>
+    <section class="wrap contact" id="kontakt" aria-labelledby="kontakt-t">
+      <p class="eyebrow"><span></span> KONTAKT</p><h2 id="kontakt-t">Masz pomysł? Pogadajmy.</h2><p>Napisz, komu projekt ma służyć i co ma ułatwiać. Wystarczą dwa zdania.</p>
+      <a class="button" href="mailto:info@creacore.pl">Napisz do Damiana</a><p>Damian Kudławiec · info@creacore.pl</p>
     </section>
   </main>
-  <aside class="space-hud" hidden aria-hidden="true"><span data-scene>Wejście</span><span class="space-hud-bar"><i></i></span></aside>
-  <footer class="wrap bottom"><span>Damian Kudławiec · wsparcie projektowe: Wiktoria (AI)</span><a href="#start">Wróć na górę</a></footer>
+  <footer class="wrap footer"><span>CREA CORE · Damian Kudławiec · wsparcie projektowe: Wiktoria (AI)</span><a href="#start">Wróć na górę</a></footer>
 </body>
 </html>

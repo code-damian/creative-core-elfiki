@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Centrum konta · CREA CORE</title>
+  <link rel="stylesheet" href="panel.css">
+  <script src="panel.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top wrap">
+    <a class="wordmark" href="/" aria-label="CREA CORE: strona główna"><span aria-hidden="true">◈</span> CREA CORE</a>
+    <nav aria-label="Nawigacja"><a href="/">Start</a><a href="/katalog/">Katalog</a><a href="/blog/">Blog</a><a href="./" aria-current="page">Konto</a></nav>
+  </header>
+  <main class="wrap" id="tresc">
+    <section class="hero" aria-labelledby="tytul">
+      <div>
+        <span class="pill">WERSJA DEMONSTRACYJNA</span>
+        <p class="eyebrow">01 / PRZESTRZEŃ UŻYTKOWNIKA</p>
+        <h1 id="tytul">Konto, które daje <em>więcej.</em></h1>
+        <p>Zobacz, jak działa rejestracja, profil i zgłaszanie materiałów. Wypróbuj też kolejkę administratora. To symulacja bez prawdziwych danych, logowania, wysyłki i publikacji.</p>
+      </div>
+      <dl class="levels"><div><dt>Gość</dt><dd>Przegląda katalog i pobiera bezpłatne materiały.</dd></div><div><dt>Użytkownik</dt><dd>Zapisuje ulubione, zmienia ustawienia profilu i zgłasza materiały.</dd></div><div><dt>Administrator</dt><dd>Przegląda kolejkę i decyduje, które zgłoszenia zaakceptować.</dd></div></dl>
+    </section>
+    <div class="workspace">
+      <aside class="rail" aria-label="Widoki symulacji">
+        <p class="eyebrow">SCENARIUSZE</p>
+        <button type="button" class="view active" data-view="start" aria-controls="start" aria-pressed="true"><span>01</span> Rejestracja i logowanie</button>
+        <button type="button" class="view" data-view="profil" aria-controls="profil" aria-pressed="false"><span>02</span> Panel użytkownika</button>
+        <button type="button" class="view" data-view="moderacja" aria-controls="moderacja" aria-pressed="false"><span>03</span> Panel administratora</button>
+        <button type="button" class="quiet reset">Wyczyść postęp demonstracji</button>
+      </aside>
+      <div class="stage">
+        <section id="start" class="pane" aria-labelledby="start-title">
+          <div class="pane-head"><span class="pill lavender">KONTO DEMO</span><h2 id="start-title" tabindex="-1">Od gościa do użytkownika</h2><p>Przejdź trzy etapy na gotowym koncie testowym. Adres z domeną <code>.invalid</code> jest fikcyjny, a formularz nie pobiera haseł.</p></div>
+          <div class="flow">
+            <article><span class="step">01</span><h3>Rejestracja</h3><p class="account-email"><code>ola@example.invalid</code></p><p>Przykład wymagań hasła: od 12 do 128 znaków. Możesz używać liter, cyfr, spacji i symboli. Najlepiej sprawdza się długa, unikalna fraza.</p><button type="button" class="action" data-register>Utwórz konto demo</button></article>
+            <article><span class="step">02</span><h3>Weryfikacja adresu</h3><p>Konto można aktywować dopiero po potwierdzeniu adresu. W pokazie nie wysyłamy wiadomości.</p><button type="button" class="action" data-verify disabled>Potwierdź fikcyjny e-mail</button></article>
+            <article><span class="step">03</span><h3>Logowanie</h3><p>W działającym systemie na tym etapie obowiązują limity prób i ochrona przed botami. W podglądzie po prostu otwierasz przykładowy panel.</p><button type="button" class="action" data-login disabled>Otwórz konto demo</button></article>
+          </div>
+        </section>
+        <section id="profil" class="pane" aria-labelledby="profil-title" hidden>
+          <div class="pane-head"><span class="pill mint">UŻYTKOWNIK · PODGLĄD</span><h2 id="profil-title" tabindex="-1">Twój profil i materiały</h2><p data-profile-note></p></div>
+          <div class="profile-content" data-profile-content hidden>
+            <div class="profile-grid">
+              <article class="card"><h3>Dane profilu</h3><p>Ola · przykładowe konto</p><p><code data-address></code></p><div class="actions"><button type="button" class="quiet" data-email>Zmień adres w symulacji</button><button type="button" class="quiet" data-password>Zasymuluj zmianę hasła</button></div><p class="hint">Nie używamy prawdziwego hasła ani nie wysyłamy wiadomości.</p></article>
+              <article class="card"><h3>Ulubione</h3><p>Zachowaj przykładowe materiały do obejrzenia później.</p><ul class="plain" data-favorites></ul></article>
+            </div>
+            <div class="card add">
+              <div><h3>Zgłoś przykładowy materiał</h3><p>Zgłoszenie trafi do kolejki tylko w tej karcie. Nie przyjmujemy plików ani adresów URL.</p></div>
+              <form class="submission" data-submission>
+                <label for="przyklad">Pozycja do zgłoszenia</label>
+                <select id="przyklad" required>
+                  <option value="budzet">Budżet domowy · Szablony</option>
+                  <option value="labirynt">Labirynt neonów · Gry</option>
+                  <option value="sortowanie">Porządek w folderach · Skrypty</option>
+                  <option value="notatki">Notatnik codzienny · Aplikacje</option>
+                  <option value="magazyn">Mini magazyn · Systemy firmowe</option>
+                </select>
+                <button class="action" type="submit">Dodaj do kolejki</button>
+              </form>
+            </div>
+            <div class="card"><h3>Moje zgłoszenia</h3><div data-own></div></div>
+            <button type="button" class="quiet" data-logout>Zakończ sesję demo</button>
+          </div>
+          <button type="button" class="action" data-return>Przejdź do rejestracji demo</button>
+        </section>
+        <section id="moderacja" class="pane" aria-labelledby="admin-title" hidden>
+          <div class="pane-head"><span class="pill coral">ADMINISTRATOR · PODGLĄD</span><h2 id="admin-title" tabindex="-1">Moderacja katalogu</h2><p>To osobny scenariusz demonstracyjny, dostępny bez uprawnień. Decyzje zmieniają wyłącznie przykładową kolejkę; nic nie trafia do publicznego katalogu.</p></div>
+          <div class="metrics" data-metrics></div>
+          <label for="filtr">Status zgłoszenia</label>
+          <select id="filtr" data-filter><option value="all">Wszystkie zgłoszenia</option><option value="pending">Oczekujące</option><option value="approved">Zaakceptowane</option><option value="rejected">Odrzucone</option></select>
+          <ul class="plain moderation" data-queue aria-label="Kolejka moderacji"></ul>
+          <p class="hint">W prawdziwym panelu dopiero administrator może opublikować sprawdzony materiał po weryfikacji praw i bezpieczeństwa pliku.</p>
+        </section>
+        <p class="notice" role="status" aria-live="polite"></p>
+        <noscript><p class="notice">Włącz JavaScript, aby uruchomić symulację. Żadne dane nie są wysyłane.</p></noscript>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap"><span>CREA CORE / Centrum konta</span><a href="/katalog/">Wróć do katalogu</a></footer>
+</body>
+</html>
