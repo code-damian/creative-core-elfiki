@@ -7,6 +7,7 @@
   let filmOnScreen = true;
   let frame = 0;
   function refreshFilm() {
+    if (!film) return;
     const stopped = motion.matches || studio.dataset.still === 'true';
     if (stopped || navigator.connection?.saveData || !filmOnScreen || document.hidden) { film.pause(); return; }
     if (!film.getAttribute('src')) film.src = film.dataset.source;
@@ -15,7 +16,7 @@
   new MutationObserver(refreshFilm).observe(studio, { attributes: true, attributeFilter: ['data-still'] });
   motion.addEventListener('change', refreshFilm);
   document.addEventListener('visibilitychange', refreshFilm);
-  if ('IntersectionObserver' in window) {
+  if (film && 'IntersectionObserver' in window) {
     new IntersectionObserver(([entry]) => { filmOnScreen = entry.isIntersecting; refreshFilm(); }, { threshold: .12 }).observe(film);
   }
   function light() {
