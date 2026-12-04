@@ -1,36 +1,30 @@
 (() => {
-  const film = document.querySelector('.entry-film');
   const studio = document.querySelector('.light-studio');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const tints = ['#dcd0ff', '#daf5eb', '#ffe4d8', '#e3dcff'];
   const tracks = [...document.querySelectorAll('[data-track]')];
-  let filmOnScreen = true;
   let frame = 0;
-  function refreshFilm() {
-    if (!film) return;
-    const stopped = motion.matches || studio.dataset.still === 'true';
-    if (stopped || navigator.connection?.saveData || !filmOnScreen || document.hidden) { film.pause(); return; }
-    if (!film.getAttribute('src')) film.src = film.dataset.source;
-    film.play().catch(() => {});
-  }
-  new MutationObserver(refreshFilm).observe(studio, { attributes: true, attributeFilter: ['data-still'] });
-  motion.addEventListener('change', refreshFilm);
-  document.addEventListener('visibilitychange', refreshFilm);
-  if (film && 'IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => { filmOnScreen = entry.isIntersecting; refreshFilm(); }, { threshold: .12 }).observe(film);
-  }
+  let lastScroll = -1;
+  let lastTint = -1;
   function light() {
     frame = 0;
     const guide = innerHeight * .58;
     const nearest = tracks.map((track, i) => [(track.getBoundingClientRect().top + track.clientHeight / 2 - guide) ** 2, i])
       .sort((a,b) => a[0]-b[0])[0][1];
-    studio.style.setProperty('--scene-tint', tints[nearest % tints.length]);
+    if (nearest !== lastTint) {
+      studio.style.setProperty('--scene-tint', tints[nearest % tints.length]);
+      lastTint = nearest;
+    }
+    const position = Math.max(0, Math.min(1200, scrollY));
+    if (lastScroll !== position) {
+      studio.style.setProperty('--steady-scale', (1 + position * .000045).toFixed(4));
+      lastScroll = position;
+    }
   }
   function schedule() { if (!frame) frame = requestAnimationFrame(light); }
   addEventListener('scroll', schedule, { passive: true });
   addEventListener('resize', schedule, { passive: true });
   schedule();
-  refreshFilm();
 
   const orbit = document.querySelector('[data-orbit]');
   const stage = orbit.querySelector('.orbit-stage');

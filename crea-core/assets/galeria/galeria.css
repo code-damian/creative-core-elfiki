@@ -13,7 +13,6 @@ h1,h2,h3,.type-relief{font-family:Bricolage,system-ui,sans-serif;font-variation-
 .light-studio .bar nav a{color:var(--ink)}
 .light-studio .brand img{width:clamp(7.5rem,15vw,10rem);height:auto}
 .light-studio .hero{position:relative;width:100%;min-height:100svh;display:grid;align-content:center;isolation:isolate;overflow:hidden;padding:clamp(8rem,17vw,12rem) max(1.25rem,calc((100vw - 72rem)/2)) 4rem}
-.entry-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% center;z-index:-2}
 .light-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fbf8fff8 2%,#fbf8ffed 28%,#fbf8ffbd 49%,#fbf8ff12 82%),linear-gradient(0deg,#f9eff69e,transparent 28%)}
 .light-studio .hero h1{max-width:13ch;font-size:clamp(3.55rem,9vw,8.75rem);letter-spacing:-.083em}
 .light-studio .hero h1 em{background:linear-gradient(90deg,#5839aa,#884d94,#a84947);background-clip:text}
@@ -61,7 +60,7 @@ h1,h2,h3,.type-relief{font-family:Bricolage,system-ui,sans-serif;font-variation-
 .download-list li>div:last-child{display:flex;gap:.85rem;flex-wrap:wrap}
 .download-list a{min-height:2.75rem;display:inline-flex;align-items:center;color:#422875}
 @media(max-width:48rem){.light-studio .bar{gap:.15rem}.light-studio .bar nav a{padding:.25rem 0;min-height:2.35rem}.light-hero::before{background:linear-gradient(90deg,#fbf8fff5,#fbf8ffc2 60%,#fbf8ff67)}.lab-grid{grid-template-columns:1fr}.type-specimen{min-height:14rem}.light-studio .hero{padding-top:8.5rem}}
-@media(prefers-reduced-motion:reduce){.orbit-card{transition:none}.entry-film{visibility:hidden}.light-hero{background:url("studio.webp") 58% center/cover no-repeat}}
+@media(prefers-reduced-motion:reduce){.orbit-card{transition:none}.light-studio .space-photo{transform:none}}
 .light-studio[data-still="true"] .orbit-card{transition:none}
 @media(prefers-reduced-motion:no-preference){.space-shade{transition:box-shadow .65s ease}}
 .light-studio[data-still="true"] .space-shade{transition:none}
@@ -71,3 +70,8 @@ h1,h2,h3,.type-relief{font-family:Bricolage,system-ui,sans-serif;font-variation-
 .category-light .services article{background:#fffc;border-color:#c8bcda}
 .category-light .bar nav a{color:var(--ink)}
 .category-light .button{background:#292044;color:#fff;border-radius:100px}
+
+/* Jeden nieruchomy podczas postoju kadr: bez wideo, ramek i pętli kamery. */
+.light-studio .space-photo{transform:scale(var(--steady-scale,1));transform-origin:60% 51%}
+.light-studio[data-still="true"] .space-photo{transform:none}
+@media(max-width:48rem){.light-studio .space-photo{transform:none;object-position:58% center}}
