@@ -26,6 +26,23 @@
     <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-2" />
     <script type="module" src="/elfiki/identity-update.js?v=plansza-2"></script>
     <link rel="stylesheet" href="/elfiki/album-demo.css?v=pl-1" />
+    <style>
+      .opening-credit-contact{
+        display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;
+        max-width:100%;margin-top:.6rem;padding:.3rem .8rem;pointer-events:auto;
+        border:1px solid #724d8855;border-radius:999px;color:#422854;background:#fff9f4dc;
+        font-size:.85rem;font-weight:800;line-height:1.15;text-decoration:none;
+      }
+      .opening-credit-contact svg{flex:none;color:#714382}
+      .opening-credit-contact small{font-size:.77rem;font-weight:650}
+      .opening-credit-contact:hover{background:#fff;text-decoration:underline;text-underline-offset:.2em}
+      .opening-credit-contact:focus-visible{outline:2px solid #593876;outline-offset:3px}
+      @media(prefers-reduced-motion:no-preference){
+        .opening-credit:not([hidden]) .opening-credit-contact svg{animation:contact-spark .72s .3s ease-out both}
+        @keyframes contact-spark{0%{opacity:.55;transform:translateY(3px) rotate(-8deg)}
+          68%{opacity:1;transform:translateY(-2px) rotate(5deg)}100%{opacity:1;transform:none}}
+      }
+    </style>
   </head>
   <body class="home">
     <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -38,9 +55,20 @@
         </button>
       </div>
       <p class="opening-credit-author">Damian Kudławiec</p>
-      <p class="opening-credit-role">Autor i programowanie · Creative Core</p>
+      <p class="opening-credit-role">Niezależny twórca projektu strony</p>
+      <p class="opening-credit-stack">Programowanie · Creative Core</p>
       <p class="opening-credit-stack">Responsywny motyw · galeria · animacje 3D</p>
       <p class="opening-credit-stack">Osobny portal testowy: rejestracja i rekrutacja · Python i SQLite</p>
+      <a class="opening-credit-contact" href="https://www.facebook.com/share/1EVi5VyxUD/"
+        target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor"
+          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 5.5h11.5a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H10L5.5 19v-3.5H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2Z"/>
+          <path d="m18.5 3.5.75 2.25 2.25.75-2.25.75-.75 2.25-.75-2.25-2.25-.75 2.25-.75.75-2.25Z"/>
+          <path d="M6 9h6.5M6 12h4"/>
+        </svg>
+        <span>Kontakt z twórcą <small>· Facebook</small></span>
+      </a>
     </aside>
     <header>
       <div class="wrap bar">
