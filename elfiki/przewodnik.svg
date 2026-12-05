@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+ <defs>
+  <linearGradient id="l" x2="1" y2="1"><stop stop-color="#f9d692"/><stop offset="1" stop-color="#ffd1ca"/></linearGradient>
+  <linearGradient id="b" x2="1" y2="1"><stop stop-color="#b6a1e2"/><stop offset="1" stop-color="#7763bd"/></linearGradient>
+  <filter id="s" x="-.25" y="-.25" width="1.5" height="1.6"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#49306b" flood-opacity=".20"/></filter>
+ </defs>
+ <path d="M56 172C23 119 89 60 167 60c62 0 119 45 175 19 75-35 132 12 135 81s-57 141-132 151c-129 16-240-24-289-139Z" fill="#fff9ee"/>
+ <path d="M51 249c60 15 74-44 66-95s47-98 97-76c65 28 130 15 170-8s79 9 58 47m-37 160c23-7 58-19 63-50" fill="none" stroke="#996aca" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 11"/>
+ <g transform="translate(78 118) rotate(-13 101 76)" filter="url(#s)">
+  <rect x="7" y="7" width="209" height="147" rx="26" fill="url(#b)"/>
+  <path d="M111 131c-32-17-62-23-90-12V22c36-14 66-11 90 8 25-19 55-22 91-8v97c-29-11-59-5-91 12Z" fill="#fff8e6"/>
+  <path d="M111 30v101m-74-84c25-8 43-6 59 4m-59 18c25-8 43-6 59 4m31-22c18-10 34-12 57-4m-57 26c18-10 34-12 57-4" fill="none" stroke="#624e94" stroke-opacity=".52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 88c8-13 25-6 24 6-1 8-11 14-24 20-13-6-23-12-24-20-1-12 16-19 24-6Z" fill="#e87986"/>
+ </g>
+ <g transform="translate(327 107) rotate(10 63 89)" filter="url(#s)">
+  <rect width="126" height="173" rx="22" fill="url(#l)"/>
+  <circle cx="63" cy="73" r="44" fill="#fff9e8"/>
+  <circle cx="63" cy="73" r="32" fill="#c6e8cd"/>
+  <circle cx="65" cy="74" r="13" fill="#f57e6c"/>
+  <path d="M65 61c-1-9 5-12 11-12m-32 89h38m-32 12h26" fill="none" stroke="#46674f" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <path d="M303 56c0 18-7 25-24 25 17 0 24 7 24 25 0-18 7-25 24-25-17 0-24-7-24-25ZM66 245c0 11-5 16-16 16 11 0 16 5 16 16 0-11 5-16 16-16-11 0-16-5-16-16Z" fill="#e28c52"/>
+ <circle cx="294" cy="289" r="8" fill="#a385cf"/><circle cx="475" cy="162" r="6" fill="#d88dad"/>
+</svg>

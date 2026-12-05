@@ -22,6 +22,7 @@
     <script type="module" src="/elfiki/experience.js"></script>
     <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-1" />
     <script type="module" src="/elfiki/identity-update.js?v=plansza-1"></script>
+    <link rel="stylesheet" href="/elfiki/przewodnik.css?v=1" />
   </head>
   <body class="rodzice">
     <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -41,87 +42,95 @@
       </div>
     </header>
     <main id="tresc">
-      <section class="section wrap parents" id="rodzice">
-        <div>
-          <p class="tag">Dla rodziców</p>
-          <h1>Przed pierwszą wizytą</h1>
-          <p class="section-intro">Zapisy, adaptacja i materiały, do których możesz wrócić w domu.</p>
-        </div>
-        <div>
-          <details id="rekrutacja" open>
-            <summary>Rekrutacja i zapisy</summary>
-            <p>
-              Zgłoszenia są przyjmowane przez cały rok. Przedszkole przyjmuje dzieci od 2,5 do 6 lat, a dla
-              sześciolatków prowadzi zerówkę. Wiek przyjęcia do żłobka zaczyna się od ukończenia pierwszego
-              roku.
-            </p>
-            <p>
-              Zapisz się przez
-              <a href="https://www.elfiki.info/general-7">oficjalną stronę naboru</a>
-              albo skontaktuj się z
-              <a href="/elfiki/kontakt/">wybraną placówką</a>
-              telefonicznie lub mailowo.
-            </p>
-          </details>
-          <details id="adaptacja">
-            <summary>Jak wygląda adaptacja?</summary>
-            <p>
-              Adaptacja w żłobku i przedszkolu integracyjnym trwa około dwóch tygodni. Przez pierwsze dni
-              rodzic może towarzyszyć dziecku w sali.
-              <a class="source-link" href="https://www.elfiki.info/kopia-rekrutacja">
-                Zasady adaptacji Elfików
-              </a>
-              .
-            </p>
-          </details>
-          <details id="posilki">
-            <summary>Posiłki i diety</summary>
-            <p>
-              Dzieci otrzymują śniadanie, zupę, drugie danie i podwieczorek. Placówka informuje także o
-              dietach wegetariańskich, bezmlecznych oraz możliwości dostosowania posiłków przy alergiach.
-              Szczegóły ustal z wybraną placówką.
-              <a class="source-link" href="https://www.elfiki.info/general-6">Informacje o wyżywieniu</a>
-              .
-            </p>
-          </details>
-          <details id="materialy">
-            <summary>Materiały do pobrania</summary>
-            <ul>
-              <li>
-                <a href="https://www.elfiki.info/_files/ugd/56b0bd_d21ca10487e04695ad28b1ecdc16cf9c.pdf">
-                  Karty pracy · labirynty (PDF)
-                </a>
-              </li>
-              <li>
-                <a href="https://www.elfiki.info/_files/ugd/56b0bd_98eb204d4c7045f1b3547b54bbd72f57.pdf">
-                  Karty ruchowe i dźwiękowe (PDF)
-                </a>
-              </li>
-              <li>
-                <a href="https://www.elfiki.info/_files/ugd/56b0bd_451b92443d29428aa57d17ea5c68adf2.pdf">
-                  Układanka owocowa (PDF)
-                </a>
-              </li>
-              <li><a href="https://www.elfiki.info/materia%C5%82y-do-pobrania">Wszystkie materiały</a></li>
-            </ul>
-          </details>
-          <details>
-            <summary>Oferta i współpraca</summary>
-            <div class="links">
-              <a href="https://www.elfiki.info/blank-2">Oferta placówek</a>
-              <a href="https://www.elfiki.info/about-6">Współpraca Mazowsze</a>
-            </div>
-          </details>
-          <details>
-            <summary>Standardy ochrony dzieci</summary>
-            <p>
-              <a href="https://www.elfiki.info/_files/ugd/56b0bd_cf5aeb7158cf4dbcbe111e316c1ab43c.pdf">
-                Polityka i procedury ochrony dzieci przed krzywdzeniem (PDF)
-              </a>
-            </p>
-          </details>
-        </div>
+      <div class="section wrap guide" id="rodzice">
+        <header class="guide-hero">
+          <div>
+            <p class="tag">Dla rodziców</p>
+            <h1>Przewodnik po Elfikach</h1>
+            <p class="section-intro">Przygotuj się do pierwszej wizyty, znajdź materiały do zabawy i sprawdź, z kim się skontaktować.</p>
+            <nav class="guide-links" aria-label="Tematy przewodnika">
+              <a href="#przestrzenie">Wybierz placówkę</a>
+              <a href="#materialy">Do pobrania</a>
+              <a href="#wspolpraca">Współpraca</a>
+              <a href="/elfiki/kontakt/">Lokalizacje</a>
+            </nav>
+          </div>
+          <img src="/elfiki/przewodnik.svg" width="520" height="360" alt="" />
+        </header>
+        <section class="guide-section" id="przestrzenie" aria-labelledby="guide-spaces">
+          <h2 id="guide-spaces">Co dotyczy Twojej placówki?</h2>
+          <div class="guide-grid">
+          <article class="guide-card info-card">
+            <span class="guide-chip">Przedszkole i żłobek</span>
+            <h3>Codzienność i zapisy</h3>
+            <p>Posiłki, diety, adaptacja, rekrutacja i oferta Targówka.</p>
+            <a href="/elfiki/przedszkole-i-zlobek/#codziennosc">Zobacz informacje dla rodziców</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Punkt terapeutyczny</span>
+            <h3>Pierwsze spotkanie</h3>
+            <p>Sprawdź, jak wygląda rekrutacja do punktu i gdzie znaleźć warunki pobytu.</p>
+            <a href="/elfiki/punkt-terapeutyczny/#rekrutacja-punkt">Poznaj zasady punktu</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Centrum Elfi</span>
+            <h3>Diagnoza i wsparcie</h3>
+            <p>Zobacz formy pomocy, współpracę z rodziną oraz pakiety zajęć.</p>
+            <a href="/elfiki/centrum-elfi/#wsparcie-rodziny">Poznaj ofertę Centrum</a>
+          </article>
+          </div>
+          <nav class="guide-links" aria-label="Przedszkole i żłobek: najczęstsze sprawy">
+            <a id="rekrutacja" href="/elfiki/przedszkole-i-zlobek/#rekrutacja">Rekrutacja</a>
+            <a id="adaptacja" href="/elfiki/przedszkole-i-zlobek/#adaptacja">Adaptacja</a>
+            <a id="posilki" href="/elfiki/przedszkole-i-zlobek/#posilki">Posiłki</a>
+            <a href="/elfiki/przedszkole-i-zlobek/#oferta-targowek">Oferta Targówka</a>
+          </nav>
+        </section>
+        <section class="guide-section" id="materialy" aria-labelledby="guide-files">
+          <h2 id="guide-files">Materiały do pobrania</h2>
+          <p>Pliki i wzory pochodzą z oficjalnej strony Elfików.</p>
+          <div class="guide-grid">
+          <article class="guide-card info-card">
+            <span class="guide-chip">Na papierze</span>
+            <h3>Labirynty</h3>
+            <p>Pomóż Elfikowi odszukać drogę do mamy.</p>
+            <a href="https://www.elfiki.info/_files/ugd/56b0bd_d21ca10487e04695ad28b1ecdc16cf9c.pdf">Otwórz labirynty (PDF)</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Do zabawy</span>
+            <h3>Karty ruchowe i dźwiękowe</h3>
+            <p>Zabawy w naśladowanie ruchów i odgłosów.</p>
+            <a href="https://www.elfiki.info/_files/ugd/56b0bd_98eb204d4c7045f1b3547b54bbd72f57.pdf">Otwórz karty (PDF)</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Do ułożenia</span>
+            <h3>Układanka owocowa</h3>
+            <p>Owocowe obrazki do wspólnego układania.</p>
+            <a href="https://www.elfiki.info/_files/ugd/56b0bd_451b92443d29428aa57d17ea5c68adf2.pdf">Otwórz układankę (PDF)</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Do rozmowy</span>
+            <h3>Wskaźnik emocji</h3>
+            <p>Pomoc w nazywaniu tego, co czujemy. Wzór zobaczysz na oficjalnej stronie.</p>
+            <a href="https://www.elfiki.info/materia%C5%82y-do-pobrania">Zobacz wzór</a>
+          </article>
+          <article class="guide-card info-card">
+            <span class="guide-chip">Dokumenty</span>
+            <h3>Standardy ochrony dzieci</h3>
+            <p>Polityka i procedury opublikowane przez Elfiki.</p>
+            <a href="https://www.elfiki.info/_files/ugd/56b0bd_cf5aeb7158cf4dbcbe111e316c1ab43c.pdf">Otwórz standardy (PDF)</a>
+          </article>
+          </div>
+        </section>
+      <section id="wspolpraca" class="guide-section guide-block guide-peach" aria-labelledby="wspolpraca-title">
+        <p class="tag">Archiwum · Mazowsze</p>
+        <h2 id="wspolpraca-title">Stacja Relacja</h2>
+        <p><time datetime="2026-05-16">16 maja 2026 r.</time> · Przedszkole Elfiki, ul. Codzienna 8A w Warszawie.</p>
+        <p>Elfiki zaprosiły rodziny na spotkanie z zabawami i rozmowami o emocjach, potrzebach i granicach. Partnerem wydarzenia był Samorząd Województwa Mazowieckiego.</p>
+        <a href="https://www.elfiki.info/about-6">Zobacz zapowiedź na stronie Elfików</a>
       </section>
+
+      </div>
       <section class="section wrap family-access" aria-labelledby="family-title">
         <div>
           <p class="film-kicker">
