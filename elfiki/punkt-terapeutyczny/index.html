@@ -25,11 +25,11 @@
     <script type="module" src="/elfiki/experience.js"></script>
     <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-1" />
     <script type="module" src="/elfiki/identity-update.js?v=plansza-1"></script>
-    <link rel="stylesheet" href="/elfiki/przewodnik.css?v=1" />
+    <link rel="stylesheet" href="/elfiki/przewodnik.css?v=2" />
   </head>
   <body class="punkt">
     <a class="skip" href="#tresc">Przejdź do treści</a>
-    <header>
+    <header class="site-header">
       <div class="wrap bar">
         <a class="brand" href="/elfiki/" aria-label="Elfiki — strona główna">
           <i aria-hidden="true">✦</i>
@@ -133,7 +133,7 @@
               <p>Potwierdź wymagane dokumenty, aktualne opłaty i dalsze kroki bezpośrednio z placówką.</p>
             </article>
           </div>
-          <a class="btn out" href="https://terapeutycznypunktelfiki.netlify.app/#cennik">Oferta i cennik</a>
+          <a class="btn out" href="#oplaty-punktu">Oferta i opłaty</a>
         </div>
       </section>
 
@@ -142,7 +142,14 @@
         <h2 id="rekrutacja-punkt-title">Rekrutacja i warunki pobytu</h2>
         <p>Pierwszy krok to konsultacja z dyrekcją i psychologiem. Po spotkaniu można ustalić dni adaptacyjne, żeby dziecko stopniowo poznało miejsce i osoby z grupy.</p>
         <p>Punkt podaje, że bezpłatny pobyt od 8:00 do 13:00 dotyczy dzieci z aktualnym orzeczeniem o potrzebie kształcenia specjalnego ze względu na autyzm. Zapytaj o dokumenty, świetlicę i aktualne opłaty.</p>
-        <div class="guide-pills"><a href="https://terapeutycznypunktelfiki.netlify.app/#cennik">Cennik punktu</a><a href="/elfiki/kontakt/?placowka=punkt">Kontakt z punktem</a></div>
+        <div id="oplaty-punktu" class="guide-rates">
+          <h3>Opłaty i świetlica</h3>
+          <ul><li><strong>1 000 zł/mies.</strong> za świetlicę poza godz. 8:00–13:00 przy pobycie na podstawie wspomnianego orzeczenia.</li>
+          <li><strong>1 500 zł/mies.</strong> za pobyt bez takiego orzeczenia.</li>
+          <li><strong>1 000 zł</strong> jednorazowego wpisowego.</li></ul>
+          <p>Potwierdź kwoty i warunki bezpośrednio w punkcie przed zapisem.</p>
+        </div>
+        <div class="guide-pills"><a href="/elfiki/kontakt/?placowka=punkt">Kontakt z punktem</a></div>
       </section>
       <section id="pytania" class="faq section">
         <div class="wrap parents">
@@ -182,7 +189,7 @@
           <span>·</span>
           Opieka, edukacja i terapia
         </p>
-        <a class="footer-source" href="https://www.elfiki.info/">Oficjalna strona placówki</a>
+
         <a class="footer-source footer-admin" href="/elfiki/panel-admina/">Podgląd panelu administratora</a>
         <div class="footer-icons" aria-label="Profile społecznościowe i informacje o projekcie">
           <span

@@ -22,11 +22,11 @@
     <script type="module" src="/elfiki/experience.js"></script>
     <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-1" />
     <script type="module" src="/elfiki/identity-update.js?v=plansza-1"></script>
-    <link rel="stylesheet" href="/elfiki/przewodnik.css?v=1" />
+    <link rel="stylesheet" href="/elfiki/przewodnik.css?v=2" />
   </head>
   <body class="rodzice">
     <a class="skip" href="#tresc">Przejdź do treści</a>
-    <header>
+    <header class="site-header">
       <div class="wrap bar">
         <a class="brand" href="/elfiki/" aria-label="Elfiki — strona główna">
           <i aria-hidden="true">✦</i>
@@ -43,11 +43,11 @@
     </header>
     <main id="tresc">
       <div class="section wrap guide" id="rodzice">
-        <header class="guide-hero">
+        <div class="guide-hero">
           <div>
             <p class="tag">Dla rodziców</p>
             <h1>Przewodnik po Elfikach</h1>
-            <p class="section-intro">Przygotuj się do pierwszej wizyty, znajdź materiały do zabawy i sprawdź, z kim się skontaktować.</p>
+            <p class="section-intro">Sprawdź, jak zacząć w wybranej placówce, a w domu skorzystaj z kart zabaw i ćwiczeń.</p>
             <nav class="guide-links" aria-label="Tematy przewodnika">
               <a href="#przestrzenie">Wybierz placówkę</a>
               <a href="#materialy">Do pobrania</a>
@@ -56,23 +56,26 @@
             </nav>
           </div>
           <img src="/elfiki/przewodnik.svg" width="520" height="360" alt="" />
-        </header>
+        </div>
         <section class="guide-section" id="przestrzenie" aria-labelledby="guide-spaces">
           <h2 id="guide-spaces">Co dotyczy Twojej placówki?</h2>
           <div class="guide-grid">
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#leaf"></use></svg>
             <span class="guide-chip">Przedszkole i żłobek</span>
             <h3>Codzienność i zapisy</h3>
             <p>Posiłki, diety, adaptacja, rekrutacja i oferta Targówka.</p>
             <a href="/elfiki/przedszkole-i-zlobek/#codziennosc">Zobacz informacje dla rodziców</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#hands"></use></svg>
             <span class="guide-chip">Punkt terapeutyczny</span>
             <h3>Pierwsze spotkanie</h3>
             <p>Sprawdź, jak wygląda rekrutacja do punktu i gdzie znaleźć warunki pobytu.</p>
             <a href="/elfiki/punkt-terapeutyczny/#rekrutacja-punkt">Poznaj zasady punktu</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#spark"></use></svg>
             <span class="guide-chip">Centrum Elfi</span>
             <h3>Diagnoza i wsparcie</h3>
             <p>Zobacz formy pomocy, współpracę z rodziną oraz pakiety zajęć.</p>
@@ -88,33 +91,38 @@
         </section>
         <section class="guide-section" id="materialy" aria-labelledby="guide-files">
           <h2 id="guide-files">Materiały do pobrania</h2>
-          <p>Pliki i wzory pochodzą z oficjalnej strony Elfików.</p>
+          <p>Pobierz oryginalne PDF-y Elfików do wspólnej zabawy albo wypróbuj naszą kartę rozmowy.</p>
           <div class="guide-grid">
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#maze"></use></svg>
             <span class="guide-chip">Na papierze</span>
             <h3>Labirynty</h3>
             <p>Pomóż Elfikowi odszukać drogę do mamy.</p>
             <a href="https://www.elfiki.info/_files/ugd/56b0bd_d21ca10487e04695ad28b1ecdc16cf9c.pdf">Otwórz labirynty (PDF)</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#spark"></use></svg>
             <span class="guide-chip">Do zabawy</span>
             <h3>Karty ruchowe i dźwiękowe</h3>
             <p>Zabawy w naśladowanie ruchów i odgłosów.</p>
             <a href="https://www.elfiki.info/_files/ugd/56b0bd_98eb204d4c7045f1b3547b54bbd72f57.pdf">Otwórz karty (PDF)</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#fruit"></use></svg>
             <span class="guide-chip">Do ułożenia</span>
             <h3>Układanka owocowa</h3>
             <p>Owocowe obrazki do wspólnego układania.</p>
             <a href="https://www.elfiki.info/_files/ugd/56b0bd_451b92443d29428aa57d17ea5c68adf2.pdf">Otwórz układankę (PDF)</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#heart"></use></svg>
             <span class="guide-chip">Do rozmowy</span>
             <h3>Wskaźnik emocji</h3>
-            <p>Pomoc w nazywaniu tego, co czujemy. Wzór zobaczysz na oficjalnej stronie.</p>
-            <a href="https://www.elfiki.info/materia%C5%82y-do-pobrania">Zobacz wzór</a>
+            <p>Krótka zabawa, która pomaga zacząć rozmowę o tym, co dziś czujemy.</p>
+            <a href="#karta-emocji">Przejdź do karty rozmowy</a>
           </article>
           <article class="guide-card info-card">
+            <svg class="guide-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="/elfiki/przewodnik-znaki.svg#doc"></use></svg>
             <span class="guide-chip">Dokumenty</span>
             <h3>Standardy ochrony dzieci</h3>
             <p>Polityka i procedury opublikowane przez Elfiki.</p>
@@ -122,12 +130,28 @@
           </article>
           </div>
         </section>
+        <section id="karta-emocji" class="guide-block guide-mint" aria-labelledby="karta-emocji-title">
+          <p class="tag">Zabawa w domu</p>
+          <h2 id="karta-emocji-title">Co dziś czuję?</h2>
+          <p>Wybierzcie emocję, nazwijcie ją i opowiedzcie sobie o chwili, w której się pojawiła.</p>
+          <div class="guide-feelings">
+            <details><summary>Radość</summary><p>Co sprawiło, że dziś się uśmiechnęliśmy?</p></details>
+            <details><summary>Smutek</summary><p>Czego nam dziś zabrakło? Co mogłoby nas pocieszyć?</p></details>
+            <details><summary>Złość</summary><p>Co nas zdenerwowało? Co pomaga nam się uspokoić?</p></details>
+            <details><summary>Strach</summary><p>Co było niepewne? Kogo możemy poprosić o pomoc?</p></details>
+          </div>
+        </section>
       <section id="wspolpraca" class="guide-section guide-block guide-peach" aria-labelledby="wspolpraca-title">
-        <p class="tag">Archiwum · Mazowsze</p>
-        <h2 id="wspolpraca-title">Stacja Relacja</h2>
-        <p><time datetime="2026-05-16">16 maja 2026 r.</time> · Przedszkole Elfiki, ul. Codzienna 8A w Warszawie.</p>
-        <p>Elfiki zaprosiły rodziny na spotkanie z zabawami i rozmowami o emocjach, potrzebach i granicach. Partnerem wydarzenia był Samorząd Województwa Mazowieckiego.</p>
-        <a href="https://www.elfiki.info/about-6">Zobacz zapowiedź na stronie Elfików</a>
+        <div class="guide-event">
+          <div>
+            <p class="tag">Archiwum · współpraca z Mazowszem</p>
+            <h2 id="wspolpraca-title">Stacja Relacja</h2>
+            <p><time datetime="2026-05-16">16 maja 2026 r.</time> · ul. Codzienna 8A, Warszawa</p>
+            <p>Na rodzinne spotkanie Elfiki zaplanowały kilka symbolicznych stacji. W zabawach i rozmowach dzieci i dorośli mieli ćwiczyć współpracę, nazywanie emocji i mówienie o własnych granicach.</p>
+            <p><strong>Partner wydarzenia:</strong> Samorząd Województwa Mazowieckiego.</p>
+          </div>
+          <img src="/elfiki/stacja-relacja.svg" width="360" height="250" alt="" loading="lazy" />
+        </div>
       </section>
 
       </div>
@@ -153,7 +177,7 @@
           <span>·</span>
           Opieka, edukacja i terapia
         </p>
-        <a class="footer-source" href="https://www.elfiki.info/">Oficjalna strona placówki</a>
+
         <a class="footer-source footer-admin" href="/elfiki/panel-admina/">Podgląd panelu administratora</a>
         <div class="footer-icons" aria-label="Profile społecznościowe i informacje o projekcie">
           <span
