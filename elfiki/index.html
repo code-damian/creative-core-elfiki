@@ -23,14 +23,20 @@
     <script type="module" src="/elfiki/film.js"></script>
     <link rel="stylesheet" href="/elfiki/experience.css" />
     <script type="module" src="/elfiki/experience.js"></script>
-    <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-1" />
-    <script type="module" src="/elfiki/identity-update.js?v=plansza-1"></script>
+    <link rel="stylesheet" href="/elfiki/identity-update.css?v=plansza-2" />
+    <script type="module" src="/elfiki/identity-update.js?v=plansza-2"></script>
     <link rel="stylesheet" href="/elfiki/album-demo.css?v=pl-1" />
   </head>
   <body class="home">
     <a class="skip" href="#tresc">Przejdź do treści</a>
     <aside class="opening-credit" aria-labelledby="opening-credit-title" hidden>
-      <p class="opening-credit-label" id="opening-credit-title">Wersja demonstracyjna</p>
+      <div class="opening-credit-header">
+        <span class="opening-credit-timer" aria-hidden="true">10 s</span>
+        <p class="opening-credit-label" id="opening-credit-title">Wersja demonstracyjna</p>
+        <button class="opening-credit-close" type="button" aria-label="Zamknij planszę demonstracyjną">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
       <p class="opening-credit-author">Damian Kudławiec</p>
       <p class="opening-credit-role">Autor i programowanie · Creative Core</p>
       <p class="opening-credit-stack">Responsywny motyw · galeria · animacje 3D</p>
